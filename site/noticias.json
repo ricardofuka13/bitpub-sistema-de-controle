@@ -1,6 +1,27 @@
 {
-  "atualizado": "2026-11-28T02:59:35+00:00",
+  "atualizado": "2026-11-28T17:14:01+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "Justiça da Argentina condena carteira de criptomoedas após bloqueio de turista em Florianópolis",
+      "link": "https://livecoins.com.br/justica-da-argentina-condena-carteira-de-criptomoedas-apos-bloqueio-de-turista-em-florianopolis/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/11/Arame-farpado-proximo-de-aviao-com-bandeira-da-Argentina.jpg",
+      "data": "2026-11-28T15:23:04+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Banco Central autoriza Binance Brasil a operar no mercado de câmbio",
+      "link": "https://livecoins.com.br/banco-central-autoriza-binance-brasil-a-operar-no-mercado-de-cambio/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/11/Bacen-em-BSB.jpg",
+      "data": "2026-11-28T14:44:52+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Vereadores de Sorocaba rejeitam parecer contrário a projeto que libera impostos e multas em criptomoedas",
+      "link": "https://livecoins.com.br/vereadores-de-sorocaba-rejeitam-parecer-contrario-a-projeto-que-libera-impostos-e-multas-em-criptomoedas/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/11/Vereador-de-Sorocaba-pediu-autorizacao-de-pagamentos-de-tributos-com-criptomoedas.jpg",
+      "data": "2026-11-28T11:16:53+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "STF mantém investigação sobre fazenda de mineração de criptomoedas com furto de energia em São Paulo",
@@ -21,27 +42,6 @@
       "link": "https://livecoins.com.br/arkham-comeca-a-monitorar-transacoes-de-mixers-de-bitcoin-incluindo-coinjoin-da-wasabi-e-whirlpool-da-samourai/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/11/lupa-bitcoin.jpg",
       "data": "2026-11-27T17:42:34+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Bitcoin registra intervalo de 1h39 entre dois blocos",
-      "link": "https://livecoins.com.br/bitcoin-registra-intervalo-de-1h39-entre-dois-blocos/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/11/bitcoin-relogio.jpg",
-      "data": "2026-11-27T15:50:16+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Trabuco aceita convite de Lula para a Fazenda com ajuste fiscal e crédito às famílias como desafios",
-      "link": "https://livecoins.com.br/trabuco-aceita-convite-de-lula-para-a-fazenda-com-ajuste-fiscal-e-credito-as-familias-como-desafios/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/11/Trabuco.jpg",
-      "data": "2026-11-27T14:49:56+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Preço do Bitcoin chega à Black Friday com desconto de 32% no ano, mas acumula alta de 20 milhões por cento desde 2010",
-      "link": "https://livecoins.com.br/preco-do-bitcoin-chega-a-black-friday-com-desconto-de-32-no-ano-mas-acumula-alta-de-20-milhoes-por-cento-desde-2010/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/11/Bitcoin-em-carrinho-de-compras-com-notas-de-Dolar.jpg",
-      "data": "2026-11-27T12:13:58+00:00"
     }
   ]
 }
