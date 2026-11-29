@@ -1,6 +1,20 @@
 {
-  "atualizado": "2026-11-29T01:43:21+00:00",
+  "atualizado": "2026-11-29T17:14:37+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "CEO do Mercado Bitcoin diz que “bancão” vai mandar de dentro na Fazenda com Trabuco: “já estavam destruindo o ambiente para empresas cripto, imaginem agora”",
+      "link": "https://livecoins.com.br/ceo-do-mercado-bitcoin-diz-que-bancao-vai-mandar-de-dentro-na-fazenda-com-trabuco-ja-estavam-destruindo-o-ambiente-para-empresas-cripto-imaginem-agora/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/11/Trabuco-no-Senado.jpg",
+      "data": "2026-11-29T16:48:59+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Ministério da Justiça treina 40 delegados da Polícia Civil e PF em criptomoedas e IA",
+      "link": "https://livecoins.com.br/ministerio-da-justica-treina-40-delegados-da-policia-civil-e-pf-em-criptomoedas-e-ia/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/11/Governo-do-Brasil-treina-delegados-em-investigacoes-avancadas-inclusive-em-criptomoedas.jpg",
+      "data": "2026-11-29T10:59:26+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Bipa fecha parceria com Foxbit por regras do BC e encerra suporte à rede Lightning",
@@ -28,20 +42,6 @@
       "link": "https://livecoins.com.br/vereadores-de-sorocaba-rejeitam-parecer-contrario-a-projeto-que-libera-impostos-e-multas-em-criptomoedas/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/11/Vereador-de-Sorocaba-pediu-autorizacao-de-pagamentos-de-tributos-com-criptomoedas.jpg",
       "data": "2026-11-28T11:16:53+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "STF mantém investigação sobre fazenda de mineração de criptomoedas com furto de energia em São Paulo",
-      "link": "https://livecoins.com.br/stf-mantem-investigacao-sobre-fazenda-de-mineracao-de-criptomoedas-com-furto-de-energia-em-sao-paulo/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/11/Foto-de-plenaria-do-STF-em-26-11.jpg",
-      "data": "2026-11-27T21:12:56+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Baleias estão aproveitando a queda para acumular mais Bitcoin, diz CryptoQuant",
-      "link": "https://livecoins.com.br/baleias-estao-aproveitando-a-queda-para-acumular-mais-bitcoin-diz-cryptoquant/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/11/baleia-bitcoin.jpg",
-      "data": "2026-11-27T18:17:25+00:00"
     }
   ]
 }
