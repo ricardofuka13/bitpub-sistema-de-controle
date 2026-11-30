@@ -254,6 +254,7 @@ h1,h2,h3{font-family:var(--f-corpo)}
 .capa{margin-top:0;border-radius:0 0 14px 14px;overflow:hidden;border:4px solid #fff;border-top:0;background:var(--preto);box-shadow:0 1px 4px rgba(0,0,0,.12);min-height:120px}
 .capa.sem{background:linear-gradient(135deg,var(--laranja),#FF9A3C);min-height:130px}
 .hero{width:100%;height:auto;max-height:300px;aspect-ratio:1200/320;object-fit:cover;border:0;display:block}
+video.hero{aspect-ratio:auto;max-height:60dvh;height:auto;background:transparent;vertical-align:top}
 .cab{display:flex;gap:14px;align-items:flex-end;margin-top:-44px;padding:0 10px;position:relative}
 .logo-card{flex:none;width:96px;height:96px;object-fit:contain;background:var(--preto);border:4px solid #fff;border-radius:14px;box-shadow:0 1px 4px rgba(0,0,0,.15)}
 .cab-txt{padding-bottom:6px;min-width:0}
@@ -1572,7 +1573,7 @@ carregarMenu();
     var c=await http('/rest/v1/rpc/cupom_popup',{method:'POST',auth:false,body:{}}); if(!c||!c.codigo)return;
     var d=c.tipo==='percent'?String(c.valor).replace('.',',')+'% de desconto':c.tipo==='valor'?R(c.valor)+' de desconto':'Frete grátis';
     $('#cpopDesc').textContent=d+(c.tipo==='frete'?' na entrega':' no seu pedido'); $('#cpopCod').textContent=c.codigo;
-    $('#cpopMini').textContent=(Number(c.minimo)>0?'Pedido mínimo '+R(c.minimo)+'. ':'')+(c.validade?'Válido até '+c.validade.split('-').reverse().join('/')+'. ':'')+'Depois é só colar na sacola.';
+    $('#cpopMini').textContent=(Number(c.minimo)>0?'Pedido mínimo '+R(c.minimo)+'. ':'')+'Depois é só colar na sacola.';
     setTimeout(function(){ if(!document.querySelector('dialog[open]')){ try{sessionStorage.setItem('bp_cpop','1')}catch(e){} abrir($('#dCupomPop')) } },1800);
   }catch(e){}
 })();
