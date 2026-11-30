@@ -352,6 +352,7 @@ input[type=text],input[type=tel],input[type=password],textarea,.aniv select{bord
 .tipos.pass label:has(input:checked) .oc small{color:#8a4b12}
 .tipos.pass label:has(input:checked)::after{content:'\2713';position:absolute;top:8px;right:8px;width:22px;height:22px;border-radius:50%;background:var(--laranja);color:#fff;display:grid;place-items:center;font:800 13px var(--f-corpo)}
 .tipos.pass label:has(input:disabled){opacity:.5;cursor:not-allowed}
+.cpop-cod{margin:4px auto;padding:12px 18px;border:2px dashed var(--laranja);border-radius:10px;background:#FFF4EA;font:800 24px/1 var(--f-corpo);letter-spacing:2px;user-select:all;word-break:break-all}
 .subpasso{margin:10px 0 2px;font:800 14px/1.2 var(--f-corpo);color:var(--texto)}
 .agres{grid-column:1/-1;margin:0;padding:10px 12px;background:#EAF7EE;border:1px solid #BFE5CA;border-radius:8px;font:700 14px/1.3 var(--f-corpo);color:#14532d}
 .agenda select{width:100%;min-height:46px;font:inherit;border:1px solid var(--borda,#ccc);border-radius:8px;padding:0 10px;background:#fff}
@@ -446,6 +447,19 @@ input[type=text],input[type=tel],input[type=password],textarea,.aniv select{bord
     <p id="promoTexto" style="margin:0;white-space:pre-line"></p>
     <button class="principal" type="button" id="promoAdd" hidden>Adicionar à sacola</button>
     <button class="secundario" type="button" data-fechar id="promoVer">Ver o cardápio</button>
+  </div>
+</dialog>
+
+<dialog id="dCupomPop" aria-labelledby="tCupomPop" class="cpop">
+  <div class="d-in" style="text-align:center">
+    <div class="d-topo" style="justify-content:flex-end"><button class="fechar" type="button" data-fechar aria-label="Fechar">&times;</button></div>
+    <div style="font-size:44px;line-height:1" aria-hidden="true">🎁</div>
+    <h2 id="tCupomPop" style="margin:4px 0 0">Cupom de boas-vindas</h2>
+    <p id="cpopDesc" style="margin:0;font:800 22px/1.2 var(--f-corpo);color:var(--laranja)"></p>
+    <div class="cpop-cod" id="cpopCod"></div>
+    <p class="mini" id="cpopMini" style="margin:0"></p>
+    <button class="principal" type="button" id="cpopCopiar">Copiar código e pedir</button>
+    <button class="secundario" type="button" data-fechar>Agora não</button>
   </div>
 </dialog>
 
@@ -1548,6 +1562,22 @@ $('#agHora').addEventListener('change',agResumo);
 $('#agDia').addEventListener('change',atualizarStatusLoja);
 
 carregarMenu();
+(async function cupomPopup(){
+  try{ if(sessionStorage.getItem('bp_cpop'))return }catch(e){}
+  try{
+    var c=await http('/rest/v1/rpc/cupom_popup',{method:'POST',auth:false,body:{}}); if(!c||!c.codigo)return;
+    var d=c.tipo==='percent'?String(c.valor).replace('.',',')+'% de desconto':c.tipo==='valor'?R(c.valor)+' de desconto':'Frete grátis';
+    $('#cpopDesc').textContent=d+(c.tipo==='frete'?' na entrega':' no seu pedido'); $('#cpopCod').textContent=c.codigo;
+    $('#cpopMini').textContent=(Number(c.minimo)>0?'Pedido mínimo '+R(c.minimo)+'. ':'')+(c.validade?'Válido até '+c.validade.split('-').reverse().join('/')+'. ':'')+'Depois é só colar na sacola.';
+    setTimeout(function(){ if(!document.querySelector('dialog[open]')){ try{sessionStorage.setItem('bp_cpop','1')}catch(e){} abrir($('#dCupomPop')) } },1800);
+  }catch(e){}
+})();
+$('#cpopCopiar').addEventListener('click',function(){
+  var cod=$('#cpopCod').textContent;
+  try{navigator.clipboard.writeText(cod)}catch(e){}
+  $('#cupomIn').value=cod; $('#cupomForm').hidden=false; $('#btnTemCupom').hidden=true;
+  toast('Código '+cod+' copiado! Aplique na sacola.'); $('#dCupomPop').close();
+});
 carregarCliente().then(function(){
   if(/[?&]pagamento=ok/.test(location.search)){
     try{history.replaceState(null,'',location.pathname)}catch(e){}

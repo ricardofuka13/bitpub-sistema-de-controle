@@ -734,9 +734,9 @@ function desenharCupons(){
   var hoje=new Date().toLocaleDateString('en-CA');
   $('#listaCupons').innerHTML=cupons.length?cupons.map(function(c){
     var venc=c.validade&&c.validade<hoje, esg=c.limite_total!=null&&c.usos>=c.limite_total, on=c.ativo&&!venc&&!esg;
-    return '<div class="fi" data-id="'+esc(c.id)+'" style="grid-template-columns:1fr"><div><b style="font-size:18px;letter-spacing:.5px">'+esc(c.codigo)+'</b> <span class="sel '+(on?'entregue':'cancelado')+'">'+(venc?'Vencido':esg?'Esgotado':c.ativo?'No ar':'Pausado')+'</span><br>'+
+    return '<div class="fi" data-id="'+esc(c.id)+'" style="grid-template-columns:1fr"><div><b style="font-size:18px;letter-spacing:.5px">'+esc(c.codigo)+'</b> <span class="sel '+(on?'entregue':'cancelado')+'">'+(venc?'Vencido':esg?'Esgotado':c.ativo?'No ar':'Pausado')+'</span>'+(c.popup?' <span class="sel">Pop-up do site</span>':'')+'<br>'+
       '<span class="mini">'+descCupomTxt(c)+(c.minimo>0?' &middot; pedido mínimo '+R(c.minimo):'')+(c.validade?' &middot; até '+c.validade.split('-').reverse().join('/'):'')+'<br>Usado '+c.usos+(c.limite_total!=null?' de '+c.limite_total:'')+(c.usos===1?' vez':' vezes')+' &middot; '+c.limite_cliente+(c.limite_cliente===1?' uso':' usos')+' por cliente'+(c.descricao?'<br><i>'+esc(c.descricao)+'</i>':'')+'</span></div>'+
-      '<div class="bt"><button class="sec" type="button" data-ctog>'+(c.ativo?'Pausar':'Pôr no ar')+'</button><button class="sec" type="button" data-cdel>Excluir</button></div></div>';
+      '<div class="bt"><button class="sec" type="button" data-cpop>'+(c.popup?'Tirar do pop-up':'Mostrar no pop-up do site')+'</button><button class="sec" type="button" data-ctog>'+(c.ativo?'Pausar':'Pôr no ar')+'</button><button class="sec" type="button" data-cdel>Excluir</button></div></div>';
   }).join(''):'<p class="vazio">Nenhum cupom criado ainda.</p>';
 }
 $('#cpSalvar').addEventListener('click',async function(){
@@ -758,7 +758,11 @@ $('#cpSalvar').addEventListener('click',async function(){
 $('#listaCupons').addEventListener('click',async function(e){
   var box=e.target.closest('.fi'); if(!box)return; var id=box.getAttribute('data-id'), c=cupons.find(function(x){return x.id===id}); if(!c)return;
   try{
-    if(e.target.closest('[data-ctog]')){ await http('/rest/v1/cupons?id=eq.'+id,{method:'PATCH',prefer:'return=minimal',body:{ativo:!c.ativo}}); c.ativo=!c.ativo; desenharCupons() }
+    if(e.target.closest('[data-cpop]')){ var novo=!c.popup;
+      if(novo)await http('/rest/v1/cupons?popup=eq.true',{method:'PATCH',prefer:'return=minimal',body:{popup:false}});
+      await http('/rest/v1/cupons?id=eq.'+id,{method:'PATCH',prefer:'return=minimal',body:{popup:novo}});
+      cupons.forEach(function(x){x.popup=false}); c.popup=novo; desenharCupons() }
+    else if(e.target.closest('[data-ctog]')){ await http('/rest/v1/cupons?id=eq.'+id,{method:'PATCH',prefer:'return=minimal',body:{ativo:!c.ativo}}); c.ativo=!c.ativo; desenharCupons() }
     else if(e.target.closest('[data-cdel]')){ var bt=e.target.closest('[data-cdel]'); if(bt.getAttribute('data-ok')!=='1'){ bt.setAttribute('data-ok','1'); bt.textContent='Confirmar exclusão'; return }
       await http('/rest/v1/cupons?id=eq.'+id,{method:'DELETE',prefer:'return=minimal'}); cupons=cupons.filter(function(x){return x.id!==id}); desenharCupons() }
   }catch(x){ alert('Não foi possível: '+x.message) }
