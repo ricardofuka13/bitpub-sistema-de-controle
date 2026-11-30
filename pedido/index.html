@@ -340,6 +340,20 @@ input[type=text],input[type=tel],input[type=password],textarea,.aniv select{bord
 .barra-g.ok{background:#E8F5EC;border-color:#9CD1AB;color:#14552A}
 .prog{height:8px;border-radius:6px;background:#EAD9BF;margin-top:7px;overflow:hidden}.prog i{display:block;height:100%;background:var(--laranja,#F60);border-radius:6px;transition:width .3s}
 .agenda{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tipos.pass{margin-top:4px}
+.tipos.pass legend{display:flex;align-items:center;gap:8px;font:800 16px/1.2 var(--f-corpo);margin-bottom:8px;grid-column:1/-1}
+.n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--preto);color:#fff;font:800 13px var(--f-corpo);flex:none}
+.tipos.pass label{flex-direction:column;align-items:stretch;justify-content:flex-start;text-align:left;padding:12px;min-height:88px;border:2px solid var(--borda);border-radius:12px;background:#fff;color:var(--texto);position:relative}
+.tipos.pass .oc{display:flex;flex-direction:column;gap:3px}
+.tipos.pass .oc i{font-style:normal;font-size:24px;line-height:1}
+.tipos.pass .oc b{font:800 15px/1.2 var(--f-corpo)}
+.tipos.pass .oc small{font:500 12.5px/1.3 var(--f-corpo);color:#6b6b72}
+.tipos.pass label:has(input:checked){background:#FFF4EA;border-color:var(--laranja);color:var(--texto)}
+.tipos.pass label:has(input:checked) .oc small{color:#8a4b12}
+.tipos.pass label:has(input:checked)::after{content:'\2713';position:absolute;top:8px;right:8px;width:22px;height:22px;border-radius:50%;background:var(--laranja);color:#fff;display:grid;place-items:center;font:800 13px var(--f-corpo)}
+.tipos.pass label:has(input:disabled){opacity:.5;cursor:not-allowed}
+.subpasso{margin:10px 0 2px;font:800 14px/1.2 var(--f-corpo);color:var(--texto)}
+.agres{grid-column:1/-1;margin:0;padding:10px 12px;background:#EAF7EE;border:1px solid #BFE5CA;border-radius:8px;font:700 14px/1.3 var(--f-corpo);color:#14532d}
 .agenda select{width:100%;min-height:46px;font:inherit;border:1px solid var(--borda,#ccc);border-radius:8px;padding:0 10px;background:#fff}
 .totais .t.fid{color:#14552A;font-weight:700}
 .passos{display:flex;gap:4px;margin:6px 0 2px}
@@ -443,12 +457,13 @@ input[type=text],input[type=tel],input[type=password],textarea,.aniv select{bord
     <div id="barraGratis" class="barra-g" role="status" hidden></div>
     <div id="itensCarrinho"></div>
     <div id="sugestoes" class="sugs" hidden></div>
-    <fieldset class="tipos">
-      <legend>Como você quer receber?</legend>
-      <label><input type="radio" name="tipo" value="retirada" checked>Retirar na loja</label>
-      <label><input type="radio" name="tipo" value="entrega">Entrega</label>
+    <fieldset class="tipos pass">
+      <legend><span class="n">1</span>Como você quer receber?</legend>
+      <label><input type="radio" name="tipo" value="retirada" checked><span class="oc"><i aria-hidden="true">🛍️</i><b>Retirar na loja</b><small>Você busca no balcão</small></span></label>
+      <label><input type="radio" name="tipo" value="entrega"><span class="oc"><i aria-hidden="true">🛵</i><b>Entrega</b><small>Levamos até você</small></span></label>
     </fieldset>
     <div id="boxEndereco" hidden>
+      <p class="subpasso">📍 Onde entregamos?</p>
       <div class="cep-row"><label>CEP<input type="text" id="cep" inputmode="numeric" maxlength="9" placeholder="00000-000" autocomplete="postal-code"></label><label>Número<input type="text" id="numEnd" maxlength="10" placeholder="Ex.: 123" autocomplete="off"></label></div>
       <p class="freteMsg" id="cepMsg" role="status">Digite o CEP e só falta o número. Ou escreva o endereço completo abaixo.</p>
       <label>Complemento (opcional, vai junto no pedido)<input type="text" id="compEnd" maxlength="40" placeholder="Apto, bloco, casa 2..." autocomplete="off"></label>
@@ -456,15 +471,17 @@ input[type=text],input[type=tel],input[type=password],textarea,.aniv select{bord
       <button class="btn-frete" type="button" id="btnFrete">Calcular frete</button>
       <p class="freteMsg" id="freteMsg" role="status"></p>
     </div>
-    <fieldset class="tipos" id="boxQuando" hidden>
-      <legend>Quando você quer?</legend>
-      <label><input type="radio" name="quando" value="agora" checked>Agora</label>
-      <label><input type="radio" name="quando" value="agendar">Agendar</label>
+    <fieldset class="tipos pass" id="boxQuando" hidden>
+      <legend><span class="n">2</span>Quando você quer?</legend>
+      <label><input type="radio" name="quando" value="agora" checked><span class="oc"><i aria-hidden="true">⚡</i><b>Agora</b><small id="qAgoraSub">Preparamos já</small></span></label>
+      <label><input type="radio" name="quando" value="agendar"><span class="oc"><i aria-hidden="true">🗓️</i><b>Agendar</b><small>Escolha dia e hora</small></span></label>
     </fieldset>
     <div id="boxAgenda" class="agenda" hidden>
+      <p class="subpasso" style="grid-column:1/-1">🗓️ Escolha o dia e o horário</p>
       <label>Dia<select id="agDia"></select></label>
       <label>Horário<select id="agHora"></select></label>
-      <p class="mini" style="grid-column:1/-1;margin:0">Seu pedido fica agendado e a gente começa a preparar perto do horário.</p>
+      <p id="agResumo" class="agres" hidden></p>
+      <p class="mini" style="grid-column:1/-1;margin:0">A gente começa a preparar perto do horário escolhido.</p>
     </div>
     <label>Observação do pedido (opcional)<input type="text" id="obsGeral" maxlength="300" placeholder="Ex.: troco para R$ 50"></label>
     <div class="cupom" id="boxCupom">
@@ -855,7 +872,10 @@ function desenharQuando(){
   var hsig=hs.join(',');
   if(hsel.getAttribute('data-sig')!==hsig){ hsel.innerHTML=hs.map(function(t){return '<option value="'+new Date(t).toISOString()+'">'+horaRotulo(t)+'</option>'}).join(''); var ok=hs.some(function(t){return new Date(t).toISOString()===hv}); if(ok)hsel.value=hv; hsel.setAttribute('data-sig',hsig) }
   ag.hidden=!rAg.checked;
+  var qs=$('#qAgoraSub'); if(qs)qs.textContent=fechado?'Loja fechada agora':'Preparamos já';
+  agResumo();
 }
+function agResumo(){var r=$('#agResumo');if(!r)return;var h=$('#agHora'),d=$('#agDia');if(agendando()&&h.selectedIndex>=0){r.textContent='✅ Pedido agendado para '+d.value+' às '+h.options[h.selectedIndex].text;r.hidden=false}else r.hidden=true}
 function atualizarStatusLoja(){
   var m=fechadoMsg(), b=$('#avisoFechado');
   document.body.classList.toggle('fechado',!!m);
@@ -1524,6 +1544,7 @@ async function enviarPedido(){
 }
 $('#btnEnviar').addEventListener('click',enviarPedido);
 $$('input[name="quando"]').forEach(function(r){r.addEventListener('change',atualizarStatusLoja)});
+$('#agHora').addEventListener('change',agResumo);
 $('#agDia').addEventListener('change',atualizarStatusLoja);
 
 carregarMenu();
