@@ -773,7 +773,11 @@ function desenharMenu(){
   $('#infoCorpo').innerHTML=(M.frase?'<p><strong>'+esc(M.frase)+'</strong></p>':'')+(M.endereco?'<p>'+esc(M.endereco)+'</p>':'')+(M.horario?'<p class="hor"><strong>Horário:</strong> '+esc(M.horario)+'</p>':'')+(M.info?'<p class="info">'+esc(M.info)+'</p>':'')+'<p class="soc"><a class="wa" href="https://wa.me/'+WHATS_LOJA+'" target="_blank" rel="noopener">WhatsApp'+(M.telefone?' '+esc(M.telefone):'')+'</a><a class="ig" href="https://www.instagram.com/bit_pub/" target="_blank" rel="noopener">Instagram @bit_pub</a></p>';
   var okImg=function(u){return /^(fotos\/[\w.-]+|https:\/\/[^\s"'<>]+)$/.test(u||'')};
   var hb=$('#heroBox'),hi=$('#hero');
-  if(okImg(M.cabecalho)){ if(hi.getAttribute('src')!==M.cabecalho)hi.src=M.cabecalho; hi.hidden=false; hb.classList.remove('sem') }else{ hi.hidden=true; hb.classList.add('sem') }
+  var hv=$('#heroVid'), cv=/\.(mp4|webm|mov)(\?|$)/i.test(M.cabecalho||'');
+  if(okImg(M.cabecalho)&&cv){ hi.hidden=true; if(!hv){ hv=document.createElement('video'); hv.id='heroVid'; hv.className='hero'; hv.muted=true; hv.defaultMuted=true; hv.loop=true; hv.autoplay=true; hv.playsInline=true; hv.setAttribute('playsinline',''); hv.setAttribute('muted',''); hv.preload='metadata'; hb.appendChild(hv) }
+    if(hv.getAttribute('src')!==M.cabecalho){ hv.src=M.cabecalho } hv.hidden=false; var pp=hv.play(); if(pp&&pp.catch)pp.catch(function(){}); hb.classList.remove('sem') }
+  else { if(hv){ hv.pause(); hv.hidden=true }
+  if(okImg(M.cabecalho)){ if(hi.getAttribute('src')!==M.cabecalho)hi.src=M.cabecalho; hi.hidden=false; hb.classList.remove('sem') }else{ hi.hidden=true; hb.classList.add('sem') } }
   var pr=(M.promocoes||[]).filter(function(p){return p&&p.titulo&&p.onde!=='site'});
   $('#promos').hidden=!pr.length;
   $('#promosLista').innerHTML=pr.map(function(p,n){
