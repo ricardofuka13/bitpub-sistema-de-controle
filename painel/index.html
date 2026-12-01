@@ -646,11 +646,11 @@ async function carregarPromos(){
   catch(e){$('#listaPromos').innerHTML='<p class="erro">'+esc(e.message)+'</p>'}
 }
 function desenharPromos(){
-  $('#listaPromos').innerHTML=promos.length?promos.map(function(p){
+  $('#listaPromos').innerHTML=promos.length?promos.map(function(p,i){
     var venc=p.validade&&p.validade<new Date().toLocaleDateString('en-CA');
     return '<div class="fi" data-id="'+p.id+'">'+(p.foto?'<img class="th" src="'+esc(p.foto)+'" alt="" loading="lazy">':'<div class="th">sem foto</div>')+
       '<div><b>'+esc(p.titulo)+'</b>'+(p.video?' <span class="mini">🎬 com vídeo</span>':'')+' <span class="mini">· '+({site:'só site oficial',pedido:'só pedidos'}[p.onde]||'site e pedidos')+'</span>'+' <span class="sel '+(p.ativa&&!venc?'entregue':'cancelado')+'">'+(venc?'Vencida':p.ativa?'No ar':'Pausada')+'</span><br><span class="mini">'+esc(p.descricao||'')+'</span>'+(p.preco_por!=null?'<br><span class="mini">'+(p.preco_de!=null?'De R$ '+Number(p.preco_de).toFixed(2).replace('.',',')+' por ':'Por ')+'<b>R$ '+Number(p.preco_por).toFixed(2).replace('.',',')+'</b></span>':'')+((p.inclui&&p.inclui.length)?'<br><span class="mini">Inclui (baixa estoque): '+p.inclui.map(function(x){var m=menuLista.find(function(y){return y.id===x.id});return x.qtd+'x '+esc(m?m.nome:'item removido')}).join(', ')+'</span>':'')+(p.validade?'<br><span class="mini">Vale até '+p.validade.split('-').reverse().join('/')+'</span>':'')+'</div>'+
-      '<div class="bt"><button class="sec" type="button" data-edit>Editar</button><button class="sec" type="button" data-tog>'+(p.ativa?'Pausar':'Pôr no ar')+'</button><button class="sec" type="button" data-del>Excluir</button></div></div>';
+      '<div class="bt"><button class="sec" type="button" data-up aria-label="Subir"'+(i===0?' disabled':'')+'>▲ Subir</button><button class="sec" type="button" data-down aria-label="Descer"'+(i===promos.length-1?' disabled':'')+'>▼ Descer</button><button class="sec" type="button" data-edit>Editar</button><button class="sec" type="button" data-tog>'+(p.ativa?'Pausar':'Pôr no ar')+'</button><button class="sec" type="button" data-del>Excluir</button></div></div>';
   }).join(''):'<p class="vazio">Nenhuma promoção cadastrada.</p>';
 }
 var DIAS_SEM=[[1,'Segunda'],[2,'Terça'],[3,'Quarta'],[4,'Quinta'],[5,'Sexta'],[6,'Sábado'],[0,'Domingo']];
@@ -719,6 +719,10 @@ $('#listaPromos').addEventListener('click',async function(e){
   var box=e.target.closest('.fi');if(!box)return;var id=box.getAttribute('data-id'),p=promos.find(function(x){return x.id===id});if(!p)return;
   try{
     if(e.target.closest('[data-edit]')){formPromo(p);window.scrollTo({top:0,behavior:'smooth'});return}
+    var mv=e.target.closest('[data-up],[data-down]');
+    if(mv){var i=promos.findIndex(function(x){return x.id===id}),j=i+(mv.hasAttribute('data-up')?-1:1);if(j<0||j>=promos.length)return;
+      var t=promos[i];promos[i]=promos[j];promos[j]=t;desenharPromos();
+      await Promise.all(promos.map(function(x,n){if(x.ordem===n)return null;x.ordem=n;return http('/rest/v1/promocoes?id=eq.'+x.id,{method:'PATCH',prefer:'return=minimal',body:{ordem:n}})}));return}
     if(e.target.closest('[data-tog]')){await http('/rest/v1/promocoes?id=eq.'+id,{method:'PATCH',prefer:'return=minimal',body:{ativa:!p.ativa}});await carregarPromos();return}
     if(e.target.closest('[data-del]')){if(!confirm('Excluir a promoção "'+p.titulo+'"?'))return;await http('/rest/v1/promocoes?id=eq.'+id,{method:'DELETE',prefer:'return=minimal'});await carregarPromos()}
   }catch(x){alert('Não foi possível: '+x.message)}
