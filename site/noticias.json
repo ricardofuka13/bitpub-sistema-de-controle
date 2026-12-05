@@ -1,6 +1,34 @@
 {
-  "atualizado": "2026-12-05T02:42:27+00:00",
+  "atualizado": "2026-12-05T17:33:40+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "Mercado de criptomoedas registra a quarta maior liquidação da história, com US$ 4,4 bilhões liquidados",
+      "link": "https://livecoins.com.br/mercado-de-criptomoedas-registra-a-quarta-maior-liquidacao-da-historia-com-us-44-bilhoes-liquidados/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/bitcoin-em-queda.jpg",
+      "data": "2026-12-05T15:17:10+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Caso OnilX: investidores relatam saques travados desde maio, antes de bloqueio judicial em junho",
+      "link": "https://livecoins.com.br/caso-onilx-investidores-relatam-saques-travados-desde-maio-antes-de-bloqueio-judicial-em-junho/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Samuel-Braga-Ramos-doutor-em-Direito-pela-Universidade-Federal-do-Parana-e-professor-de-Direito-Penal-na-pos-graduacao-da-PUCPR.jpg",
+      "data": "2026-12-05T15:11:56+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Binance anuncia investimento de US$10 Milhões para avançar a segurança pós-quântica na indústria blockchain",
+      "link": "https://livecoins.com.br/binance-anuncia-investimento-de-us10-milhoes-para-avancar-a-seguranca-pos-quantica-na-industria-blockchain/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Teclado-e-mouse-com-logo-da-Binance.jpg",
+      "data": "2026-12-05T14:10:07+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Hacks na Binance e no Mercado Bitcoin levam deputado a cobrar explicações do Banco Central para avaliar criação de mais regras ao mercado",
+      "link": "https://livecoins.com.br/hacks-na-binance-e-no-mercado-bitcoin-levam-deputado-a-cobrar-explicacoes-do-banco-central-para-avaliar-criacao-de-mais-regras-ao-mercado/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Aureo-Ribeiro-deputado.jpg",
+      "data": "2026-12-05T11:47:09+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Justiça mantém Faraó dos bitcoins em presídio federal por mais um ano e cita tentativa de entrar com celulares na cadeia",
@@ -14,34 +42,6 @@
       "link": "https://livecoins.com.br/bitcoin-cai-abaixo-dos-us-50-000-sendo-negociado-em-seu-menor-preco-desde-fevereiro-de-2024/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/bitcoin-vermelho-queda.jpg",
       "data": "2026-12-04T19:34:57+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Metaplanet, segunda maior tesouraria de Bitcoin do mundo, revela que pode vender até 15% de suas reservas",
-      "link": "https://livecoins.com.br/metaplanet-segunda-maior-tesouraria-de-bitcoin-do-mundo-revela-que-pode-vender-ate-15-de-suas-reservas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/metaplanet.jpg",
-      "data": "2026-12-04T19:03:09+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Desenvolvedores do Bitcoin colocam assinaturas pós-quânticas como prioridade em seu cronograma de desenvolvimento",
-      "link": "https://livecoins.com.br/desenvolvedores-do-bitcoin-colocam-assinaturas-pos-quanticas-como-prioridade-em-seu-cronograma-de-desenvolvimento/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/bitcoin-quantum.jpg",
-      "data": "2026-12-04T17:49:44+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "MB divulga datas de reabertura de depósitos e saques de criptomoedas",
-      "link": "https://livecoins.com.br/mb-divulga-datas-de-reabertura-de-depositos-e-saques-de-criptomoedas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/mb.jpg",
-      "data": "2026-12-04T16:46:00+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Ex-chefe da NSA descarta pânico com IA e computação quântica: “não percam o fim de semana por isso”",
-      "link": "https://livecoins.com.br/ex-chefe-da-nsa-descarta-panico-com-ia-e-computacao-quantica-nao-percam-o-fim-de-semana-por-isso/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Robert-Joyce-ex-diretor-de-ciberseguranca-da-NSA.jpg",
-      "data": "2026-12-04T16:10:14+00:00"
     }
   ]
 }
