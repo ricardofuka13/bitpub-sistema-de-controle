@@ -1,6 +1,20 @@
 {
-  "atualizado": "2026-12-05T17:33:40+00:00",
+  "atualizado": "2026-12-06T01:57:17+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "CVM admite redes de teste da ABToken no Programa Piloto DLT",
+      "link": "https://livecoins.com.br/cvm-admite-redes-de-teste-da-abtoken-no-programa-piloto-dlt/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Token-blockchain-dolar.jpg",
+      "data": "2026-12-05T22:15:17+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Bitcoins de Satoshi Nakamoto foram movidos? Entenda a polêmica",
+      "link": "https://livecoins.com.br/bitcoins-de-satoshi-nakamoto-foram-movidos-entenda-a-polemica/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/bitcoin.jpg",
+      "data": "2026-12-05T18:06:31+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Mercado de criptomoedas registra a quarta maior liquidação da história, com US$ 4,4 bilhões liquidados",
@@ -28,20 +42,6 @@
       "link": "https://livecoins.com.br/hacks-na-binance-e-no-mercado-bitcoin-levam-deputado-a-cobrar-explicacoes-do-banco-central-para-avaliar-criacao-de-mais-regras-ao-mercado/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Aureo-Ribeiro-deputado.jpg",
       "data": "2026-12-05T11:47:09+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Justiça mantém Faraó dos bitcoins em presídio federal por mais um ano e cita tentativa de entrar com celulares na cadeia",
-      "link": "https://livecoins.com.br/justica-mantem-farao-dos-bitcoins-em-presidio-federal-por-mais-um-ano-e-cita-tentativa-de-entrar-com-celulares-na-cadeia/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/PFCAT-Penitenciaria-Federal-em-Catanduvas-PR.jpg",
-      "data": "2026-12-04T21:28:43+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Bitcoin cai abaixo dos US$ 50.000, sendo negociado em seu menor preço desde fevereiro de 2024",
-      "link": "https://livecoins.com.br/bitcoin-cai-abaixo-dos-us-50-000-sendo-negociado-em-seu-menor-preco-desde-fevereiro-de-2024/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/bitcoin-vermelho-queda.jpg",
-      "data": "2026-12-04T19:34:57+00:00"
     }
   ]
 }
