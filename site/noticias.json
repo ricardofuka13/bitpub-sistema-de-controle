@@ -1,6 +1,20 @@
 {
-  "atualizado": "2026-12-06T01:57:17+00:00",
+  "atualizado": "2026-12-06T17:31:29+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "OKX promete US$ 10 milhões para Bitcoin Core e Ethereum e propõe aliança cripto contra computação quântica",
+      "link": "https://livecoins.com.br/okx-promete-us-10-milhoes-para-bitcoin-core-e-ethereum-e-propoe-alianca-cripto-contra-computacao-quantica/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Piloto-de-Formula-1-com-capacete-patrocinado-pela-OKX.jpg",
+      "data": "2026-12-06T14:22:23+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Fireblocks apresenta o Post-Quantum Bitcoin, tornando as transações resistentes a quantum 20x mais econômicas",
+      "link": "https://livecoins.com.br/fireblocks-apresenta-o-post-quantum-bitcoin-tornando-as-transacoes-resistentes-a-quantum-20x-mais-economicas/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Imagem-abstrata-em-3D.jpg",
+      "data": "2026-12-06T12:48:08+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "CVM admite redes de teste da ABToken no Programa Piloto DLT",
@@ -28,20 +42,6 @@
       "link": "https://livecoins.com.br/caso-onilx-investidores-relatam-saques-travados-desde-maio-antes-de-bloqueio-judicial-em-junho/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Samuel-Braga-Ramos-doutor-em-Direito-pela-Universidade-Federal-do-Parana-e-professor-de-Direito-Penal-na-pos-graduacao-da-PUCPR.jpg",
       "data": "2026-12-05T15:11:56+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Binance anuncia investimento de US$10 Milhões para avançar a segurança pós-quântica na indústria blockchain",
-      "link": "https://livecoins.com.br/binance-anuncia-investimento-de-us10-milhoes-para-avancar-a-seguranca-pos-quantica-na-industria-blockchain/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Teclado-e-mouse-com-logo-da-Binance.jpg",
-      "data": "2026-12-05T14:10:07+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Hacks na Binance e no Mercado Bitcoin levam deputado a cobrar explicações do Banco Central para avaliar criação de mais regras ao mercado",
-      "link": "https://livecoins.com.br/hacks-na-binance-e-no-mercado-bitcoin-levam-deputado-a-cobrar-explicacoes-do-banco-central-para-avaliar-criacao-de-mais-regras-ao-mercado/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Aureo-Ribeiro-deputado.jpg",
-      "data": "2026-12-05T11:47:09+00:00"
     }
   ]
 }
