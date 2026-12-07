@@ -1,6 +1,13 @@
 {
-  "atualizado": "2026-12-06T17:31:29+00:00",
+  "atualizado": "2026-12-07T02:08:42+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "“Saí 100% do mercado de criptomoedas”, diz Robert Kiyosaki, citando preocupação com IA",
+      "link": "https://livecoins.com.br/sai-100-do-mercado-de-criptomoedas-diz-robert-kiyosaki-citando-preocupacao-com-ia/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/robert-kiyosaki-1.jpg",
+      "data": "2026-12-06T17:44:54+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "OKX promete US$ 10 milhões para Bitcoin Core e Ethereum e propõe aliança cripto contra computação quântica",
@@ -35,13 +42,6 @@
       "link": "https://livecoins.com.br/mercado-de-criptomoedas-registra-a-quarta-maior-liquidacao-da-historia-com-us-44-bilhoes-liquidados/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/bitcoin-em-queda.jpg",
       "data": "2026-12-05T15:17:10+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Caso OnilX: investidores relatam saques travados desde maio, antes de bloqueio judicial em junho",
-      "link": "https://livecoins.com.br/caso-onilx-investidores-relatam-saques-travados-desde-maio-antes-de-bloqueio-judicial-em-junho/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Samuel-Braga-Ramos-doutor-em-Direito-pela-Universidade-Federal-do-Parana-e-professor-de-Direito-Penal-na-pos-graduacao-da-PUCPR.jpg",
-      "data": "2026-12-05T15:11:56+00:00"
     }
   ]
 }
