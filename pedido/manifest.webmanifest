@@ -1,13 +1,13 @@
 {
-  "name": "BitPub Hamburgueria & Pub - Pedidos",
-  "short_name": "BitPub Pedidos",
+  "name": "BitPub Hamburgueria & Pub",
+  "short_name": "BitPub",
   "description": "Faça seu pedido na BitPub",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#F96A05",
+  "background_color": "#FFFFFF",
   "theme_color": "#F96A05",
   "lang": "pt-BR",
   "icons": [
