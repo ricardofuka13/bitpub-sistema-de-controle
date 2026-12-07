@@ -1,47 +1,47 @@
 {
-  "atualizado": "2026-12-07T02:08:42+00:00",
+  "atualizado": "2026-12-07T22:12:05+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "Ferramenta brasileira de investigação de crimes com criptomoedas é apresentada em treinamento da INTERPOL e já é requisitada por forças de 8 países",
+      "link": "https://livecoins.com.br/ferramenta-brasileira-de-investigacao-de-crimes-com-criptomoedas-e-apresentada-em-treinamento-da-interpol-e-ja-e-requisitada-por-forcas-de-8-paises/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Cilada-Cripto-ferramenta-brasileira-de-investigacao-de-crimes-com-criptomoedas.jpg",
+      "data": "2026-12-07T21:25:13+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Bitcoin já caiu mais de 50% em sete ocasiões, mas se recuperou em seis delas, lembra especialista da Bloomberg em ETFs",
+      "link": "https://livecoins.com.br/bitcoin-ja-caiu-mais-de-50-em-sete-ocasioes-mas-se-recuperou-em-seis-delas-lembra-especialista-da-bloomberg-em-etfs/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/bitcoin-1.jpg",
+      "data": "2026-12-07T18:43:14+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Strategy, BlackRock, Coinbase e outras gigantes declaram apoio a assinaturas pós-quânticas no Bitcoin",
+      "link": "https://livecoins.com.br/strategy-blackrock-coinbase-e-outras-gigantes-declaram-apoio-a-assinaturas-pos-quanticas-no-bitcoin/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/bitcoin-computador-quantico.jpg",
+      "data": "2026-12-07T17:26:07+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "“Não estou tentando ser um advogado do Bitcoin, mas não há motivo para se preocupar”, diz Elon Musk",
+      "link": "https://livecoins.com.br/nao-estou-tentando-ser-um-advogado-do-bitcoin-mas-nao-ha-motivo-para-se-preocupar-diz-elon-musk/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/bitcoin-moeda.jpg",
+      "data": "2026-12-07T15:39:13+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Strategy compra 500 bitcoins após Michael Saylor afirmar que criptomoeda está segura",
+      "link": "https://livecoins.com.br/strategy-compra-500-bitcoins-apos-michael-saylor-afirmar-que-criptomoeda-esta-segura/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/michael-saylor.jpg",
+      "data": "2026-12-07T13:56:59+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "“Saí 100% do mercado de criptomoedas”, diz Robert Kiyosaki, citando preocupação com IA",
       "link": "https://livecoins.com.br/sai-100-do-mercado-de-criptomoedas-diz-robert-kiyosaki-citando-preocupacao-com-ia/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/robert-kiyosaki-1.jpg",
       "data": "2026-12-06T17:44:54+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "OKX promete US$ 10 milhões para Bitcoin Core e Ethereum e propõe aliança cripto contra computação quântica",
-      "link": "https://livecoins.com.br/okx-promete-us-10-milhoes-para-bitcoin-core-e-ethereum-e-propoe-alianca-cripto-contra-computacao-quantica/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Piloto-de-Formula-1-com-capacete-patrocinado-pela-OKX.jpg",
-      "data": "2026-12-06T14:22:23+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Fireblocks apresenta o Post-Quantum Bitcoin, tornando as transações resistentes a quantum 20x mais econômicas",
-      "link": "https://livecoins.com.br/fireblocks-apresenta-o-post-quantum-bitcoin-tornando-as-transacoes-resistentes-a-quantum-20x-mais-economicas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Imagem-abstrata-em-3D.jpg",
-      "data": "2026-12-06T12:48:08+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "CVM admite redes de teste da ABToken no Programa Piloto DLT",
-      "link": "https://livecoins.com.br/cvm-admite-redes-de-teste-da-abtoken-no-programa-piloto-dlt/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Token-blockchain-dolar.jpg",
-      "data": "2026-12-05T22:15:17+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Bitcoins de Satoshi Nakamoto foram movidos? Entenda a polêmica",
-      "link": "https://livecoins.com.br/bitcoins-de-satoshi-nakamoto-foram-movidos-entenda-a-polemica/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/bitcoin.jpg",
-      "data": "2026-12-05T18:06:31+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Mercado de criptomoedas registra a quarta maior liquidação da história, com US$ 4,4 bilhões liquidados",
-      "link": "https://livecoins.com.br/mercado-de-criptomoedas-registra-a-quarta-maior-liquidacao-da-historia-com-us-44-bilhoes-liquidados/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/bitcoin-em-queda.jpg",
-      "data": "2026-12-05T15:17:10+00:00"
     }
   ]
 }
