@@ -1,6 +1,13 @@
 {
-  "atualizado": "2026-12-08T20:58:45+00:00",
+  "atualizado": "2026-12-09T05:18:02+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "Disputa na Brasil Bitcoin gera multa pessoal de R$ 5 milhões a gestores e prazo de 48h ao Stark Bank",
+      "link": "https://livecoins.com.br/disputa-na-brasil-bitcoin-gera-multa-pessoal-de-r-5-milhoes-a-gestores-e-prazo-de-48h-ao-stark-bank/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Brasil-Bitcoin-na-justica.jpg",
+      "data": "2026-12-08T21:42:40+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Corretora Coins.xyz encerra atendimento para pessoas físicas no Brasil e passa a se concentrar no mercado B2B",
@@ -35,13 +42,6 @@
       "link": "https://livecoins.com.br/divulgado-por-augusto-backes-token-verem-que-dizia-ter-lastro-em-esmeraldas-e-despencou-95-e-proibido-no-brasil-pela-cvm/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Token-Verem.jpg",
       "data": "2026-12-08T13:52:44+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "CEO da Cloudflare sugere quebra do Bitcoin: “não vai precisar nem de computador quântico”",
-      "link": "https://livecoins.com.br/ceo-da-cloudflare-sugere-quebra-do-bitcoin-nao-vai-precisar-nem-de-computador-quantico/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/CEO-da-Cloudfare.jpg",
-      "data": "2026-12-08T12:33:35+00:00"
     }
   ]
 }
