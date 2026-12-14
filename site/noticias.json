@@ -1,6 +1,27 @@
 {
-  "atualizado": "2026-12-13T00:41:09+00:00",
+  "atualizado": "2026-12-14T00:15:04+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "BTG Pactual reduz fatia no Méliuz para 2,93% e tem posição vendida de 290 mil ações",
+      "link": "https://livecoins.com.br/btg-pactual-reduz-fatia-no-meliuz-para-293-e-tem-posicao-vendida-de-290-mil-acoes/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Bitcoin-rosa-e-azul.jpg",
+      "data": "2026-12-13T22:02:59+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Carteira varredora drena 97 endereços Bitcoin Taproot em 12 horas e concentra mais de 4 mil inscrições Ordinals",
+      "link": "https://livecoins.com.br/carteira-varredora-drena-97-enderecos-bitcoin-taproot-em-12-horas-e-concentra-mais-de-4-mil-inscricoes-ordinals/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Bitcoin-no-meio-de-peca-de-quebra-cabeca.jpg",
+      "data": "2026-12-13T16:22:22+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Justiça decreta prisão de 9 por rede de até bilhões com apostas ilegais e criptomoedas",
+      "link": "https://livecoins.com.br/justica-decreta-prisao-de-9-por-rede-de-ate-bilhoes-com-apostas-ilegais-e-criptomoedas/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Fachada-do-MPSP.jpg",
+      "data": "2026-12-13T13:52:54+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Brasil faz estreia histórica na China com nota AAA e capta CNY 4,5 bilhões em Panda Bonds",
@@ -21,27 +42,6 @@
       "link": "https://livecoins.com.br/quem-era-a-corretora-de-criptomoedas-com-capital-de-r-100-mil-arquivada-pelo-banco-central/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Pecas-de-domino-caindo-e-mao-segurando.jpg",
       "data": "2026-12-12T16:03:18+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Golpe de R$ 1 milhão em criptomoedas contra idoso de 75 anos leva a 5 prisões e trava de R$ 12 milhões no Mato Grosso",
-      "link": "https://livecoins.com.br/golpe-de-r-1-milhao-em-criptomoedas-contra-idoso-de-75-anos-leva-a-5-prisoes-e-trava-de-r-12-milhoes-no-mato-grosso/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Delegacia-Policia-Civil-Mato-Grosso.jpg",
-      "data": "2026-12-12T13:27:20+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Solana antecipa cronograma de proteção criptográfica contra ameaças quânticas",
-      "link": "https://livecoins.com.br/solana-antecipa-cronograma-de-protecao-criptografica-contra-ameacas-quanticas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Simbolo-da-Solana-em-mesa-de-poker.jpg",
-      "data": "2026-12-12T10:46:02+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "BNDES aprova R$ 200 milhões para QI Tech levar ativos financeiros ao blockchain e expandir IA",
-      "link": "https://livecoins.com.br/bndes-aprova-r-200-milhoes-para-qi-tech-levar-ativos-financeiros-ao-blockchain-e-expandir-ia/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/QiTech.jpg",
-      "data": "2026-12-11T21:22:33+00:00"
     }
   ]
 }
