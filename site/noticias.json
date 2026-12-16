@@ -1,6 +1,34 @@
 {
-  "atualizado": "2026-12-16T03:58:45+00:00",
+  "atualizado": "2026-12-16T19:11:38+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "Bitcoin cai 6,7% enquanto dólar mostra força contra outras moedas",
+      "link": "https://livecoins.com.br/bitcoin-cai-67-enquanto-dolar-mostra-forca-contra-outras-moedas/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/bitcoin-3.jpg",
+      "data": "2026-12-16T18:44:31+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Fundador da CryptoQuant diz que US$ 30 mil é o pior cenário que ele enxerga para o Bitcoin",
+      "link": "https://livecoins.com.br/fundador-da-cryptoquant-diz-que-us-30-mil-e-o-pior-cenario-que-ele-enxerga-para-o-bitcoin/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/bitcoin-analise-1.jpg",
+      "data": "2026-12-16T17:17:37+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Auditor de Ciladas expõe operação por trás de tokens falsos de “fundo de petróleo” com a imagem de Trump",
+      "link": "https://livecoins.com.br/auditor-de-ciladas-expoe-operacao-por-tras-de-tokens-falsos-de-fundo-de-petroleo-com-a-imagem-de-trump/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Moeda-com-imagem-de-Trump-na-Solana-e-golpe.jpg",
+      "data": "2026-12-16T12:13:58+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Homem recupera US$ 150 mil em USDC após 4 anos ao pedir ajuda à IA para destravar carteira Trezor",
+      "link": "https://livecoins.com.br/homem-recupera-us-150-mil-em-usdc-apos-4-anos-ao-pedir-ajuda-a-ia-para-destravar-carteira-trezor/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Pessoas-felizes-jogando-dolares-para-o-alto.jpg",
+      "data": "2026-12-16T11:15:31+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Flávio Dino mantém no STF veto a aumento de pena por criptomoedas em crimes antes de 2022",
@@ -14,34 +42,6 @@
       "link": "https://livecoins.com.br/ledger-divulga-detalhes-tecnicos-sobre-vulnerabilidade-em-carteiras-bitcoin-e-afirma-que-falha-afeta-outras-7-criptomoedas/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/ledger-carteira.jpg",
       "data": "2026-12-15T19:12:38+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Ataques ao setor cripto causaram perdas de US$ 9,6 bilhões, aponta CertiK",
-      "link": "https://livecoins.com.br/ataques-ao-setor-cripto-causaram-perdas-de-us-96-bilhoes-aponta-certik/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/hacker-criptomoedas.jpg",
-      "data": "2026-12-15T17:54:43+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "PF mira rede focada em roubar bancos e corretoras de criptomoedas em SP e RJ com alvo de R$ 7,2 milhões",
-      "link": "https://livecoins.com.br/pf-mira-rede-focada-em-roubar-bancos-e-corretoras-de-criptomoedas-em-sp-e-rj-com-alvo-de-r-72-milhoes/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/PF-deflagra-operacao-contra-fraudes-bancarias-apos-apuracao-de-roubo-cripto-internacional.jpg",
-      "data": "2026-12-15T17:06:39+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Deputado cita autocustódia e pede revisão em lei que obriga corretoras a monitorar criptomoedas em 48 horas",
-      "link": "https://livecoins.com.br/deputado-cita-autocustodia-e-pede-revisao-em-lei-que-obriga-corretoras-a-monitorar-criptomoedas-em-48-horas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Deputado-Calil-em-tribuna.jpg",
-      "data": "2026-12-15T13:16:10+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Operação Midas na Bahia cumpre mandados de prisão em dois estados após investigação que encontrou movimentações com criptomoedas",
-      "link": "https://livecoins.com.br/operacao-midas-na-bahia-cumpre-mandados-de-prisao-em-dois-estados-apos-investigacao-que-encontrou-movimentacoes-com-criptomoedas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Policia-Militar-da-Bahia.jpg",
-      "data": "2026-12-15T10:01:09+00:00"
     }
   ]
 }
