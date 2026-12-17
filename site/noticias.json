@@ -1,12 +1,26 @@
 {
-  "atualizado": "2026-12-17T15:27:30+00:00",
+  "atualizado": "2026-12-17T23:58:32+00:00",
   "noticias": [
     {
       "fonte": "Livecoins",
-      "titulo": "UE sanciona KuCoin e outras 12 plataformas de criptomoedas por supostas ligações com a Rússia",
-      "link": "https://livecoins.com.br/ue-sanciona-kucoin-e-outras-12-plataformas-de-criptomoedas-por-supostas-ligacoes-com-a-russia/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/kucoin-1.jpg",
-      "data": "2026-12-17T15:04:26+00:00"
+      "titulo": "Receita Federal anuncia DeCripto 2.0 para corretoras de criptomoedas",
+      "link": "https://livecoins.com.br/receita-federal-anuncia-decripto-2-0-para-corretoras-de-criptomoedas/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Bitcoin-em-destaque-com-simbolo-da-Receita-Federal-do-Brasil.jpg",
+      "data": "2026-12-17T21:02:33+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Coreia do Norte foi responsável por 86% das criptomoedas roubadas em 2026, diz Chainalysis",
+      "link": "https://livecoins.com.br/coreia-do-norte-foi-responsavel-por-86-das-criptomoedas-roubadas-em-2026-diz-chainalysis/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/coreia-do-norte-criptomoedas.jpg",
+      "data": "2026-12-17T18:43:17+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Mineradora CleanSpark anuncia venda de 7.442 bitcoins, cerca de metade de suas reservas",
+      "link": "https://livecoins.com.br/mineradora-cleanspark-anuncia-venda-de-7-442-bitcoins-cerca-de-metade-de-suas-reservas/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/cleanspark.jpg",
+      "data": "2026-12-17T17:01:54+00:00"
     },
     {
       "fonte": "Livecoins",
@@ -28,20 +42,6 @@
       "link": "https://livecoins.com.br/bitcoin-cai-67-enquanto-dolar-mostra-forca-contra-outras-moedas/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/bitcoin-3.jpg",
       "data": "2026-12-16T18:44:31+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Fundador da CryptoQuant diz que US$ 30 mil é o pior cenário que ele enxerga para o Bitcoin",
-      "link": "https://livecoins.com.br/fundador-da-cryptoquant-diz-que-us-30-mil-e-o-pior-cenario-que-ele-enxerga-para-o-bitcoin/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/bitcoin-analise-1.jpg",
-      "data": "2026-12-16T17:17:37+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Auditor de Ciladas expõe operação por trás de tokens falsos de “fundo de petróleo” com a imagem de Trump",
-      "link": "https://livecoins.com.br/auditor-de-ciladas-expoe-operacao-por-tras-de-tokens-falsos-de-fundo-de-petroleo-com-a-imagem-de-trump/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Moeda-com-imagem-de-Trump-na-Solana-e-golpe.jpg",
-      "data": "2026-12-16T12:13:58+00:00"
     }
   ]
 }
