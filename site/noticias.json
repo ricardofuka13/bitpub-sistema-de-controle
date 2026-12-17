@@ -1,6 +1,27 @@
 {
-  "atualizado": "2026-12-16T19:11:38+00:00",
+  "atualizado": "2026-12-17T15:27:30+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "UE sanciona KuCoin e outras 12 plataformas de criptomoedas por supostas ligações com a Rússia",
+      "link": "https://livecoins.com.br/ue-sanciona-kucoin-e-outras-12-plataformas-de-criptomoedas-por-supostas-ligacoes-com-a-russia/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/kucoin-1.jpg",
+      "data": "2026-12-17T15:04:26+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Projeto que institui segregação patrimonial em corretoras de criptomoedas vai para sanção de Lula",
+      "link": "https://livecoins.com.br/projeto-que-institui-segregacao-patrimonial-em-corretoras-de-criptomoedas-vai-para-sancao-de-lula/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Lula-em-Miami.jpg",
+      "data": "2026-12-17T14:11:55+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Operação Springfield bloqueia bens de 76 alvos por fraudes de R$ 261 milhões ligadas a criptomoedas",
+      "link": "https://livecoins.com.br/operacao-springfield-bloqueia-bens-de-76-alvos-por-fraudes-de-r-261-milhoes-ligadas-a-criptomoedas/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Policia-Civil-de-SP-em-destaque.jpg",
+      "data": "2026-12-17T08:26:58+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Bitcoin cai 6,7% enquanto dólar mostra força contra outras moedas",
@@ -21,27 +42,6 @@
       "link": "https://livecoins.com.br/auditor-de-ciladas-expoe-operacao-por-tras-de-tokens-falsos-de-fundo-de-petroleo-com-a-imagem-de-trump/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Moeda-com-imagem-de-Trump-na-Solana-e-golpe.jpg",
       "data": "2026-12-16T12:13:58+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Homem recupera US$ 150 mil em USDC após 4 anos ao pedir ajuda à IA para destravar carteira Trezor",
-      "link": "https://livecoins.com.br/homem-recupera-us-150-mil-em-usdc-apos-4-anos-ao-pedir-ajuda-a-ia-para-destravar-carteira-trezor/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Pessoas-felizes-jogando-dolares-para-o-alto.jpg",
-      "data": "2026-12-16T11:15:31+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Flávio Dino mantém no STF veto a aumento de pena por criptomoedas em crimes antes de 2022",
-      "link": "https://livecoins.com.br/flavio-dino-mantem-no-stf-veto-a-aumento-de-pena-por-criptomoedas-em-crimes-antes-de-2022/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Flavio-Dino-dezembro-2026.jpg",
-      "data": "2026-12-15T21:43:14+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Ledger divulga detalhes técnicos sobre vulnerabilidade em carteiras Bitcoin e afirma que falha afeta outras 7 criptomoedas",
-      "link": "https://livecoins.com.br/ledger-divulga-detalhes-tecnicos-sobre-vulnerabilidade-em-carteiras-bitcoin-e-afirma-que-falha-afeta-outras-7-criptomoedas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/ledger-carteira.jpg",
-      "data": "2026-12-15T19:12:38+00:00"
     }
   ]
 }
