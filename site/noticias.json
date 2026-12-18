@@ -1,19 +1,40 @@
 {
-  "atualizado": "2026-12-18T15:27:39+00:00",
+  "atualizado": "2026-12-18T23:57:57+00:00",
   "noticias": [
     {
       "fonte": "Livecoins",
-      "titulo": "Memecoin perde 85% de seu valor após ser removida da Binance Alpha",
-      "link": "https://livecoins.com.br/memecoin-perde-85-de-seu-valor-apos-ser-removida-da-binance-alpha/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/binance-3.jpg",
-      "data": "2026-12-18T14:57:42+00:00"
+      "titulo": "BEE4 ultrapassa a marca de R$ 10 bilhões em ativos depositados em 2026 e avança na securitização",
+      "link": "https://livecoins.com.br/bee4-ultrapassa-a-marca-de-r-10-bilhoes-em-ativos-depositados-em-2026-e-avanca-na-securitizacao/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Patricia-Stille-BEE4.jpg",
+      "data": "2026-12-18T21:23:05+00:00"
     },
     {
       "fonte": "Livecoins",
-      "titulo": "FBI revela que hackers norte-coreanos usaram empresa fictícia para oferecer falsas vagas de emprego e roubar criptomoedas",
-      "link": "https://livecoins.com.br/fbi-revela-que-hackers-norte-coreanos-usaram-empresa-ficticia-para-oferecer-falsas-vagas-de-emprego-e-roubar-criptomoedas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/hackers.jpg",
-      "data": "2026-12-18T14:01:20+00:00"
+      "titulo": "STJ solta fundador da OnilX da prisão, Fábio Lino, com tornozeleira e veto a criptomoedas",
+      "link": "https://livecoins.com.br/stj-solta-fundador-da-onilx-da-prisao-fabio-lino-com-tornozeleira-e-veto-a-criptomoedas/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Fabio-Lino-em-audiencia-de-custodia-apos-prisao-pela-PF.jpg",
+      "data": "2026-12-18T18:00:01+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Block é multada em US$ 964 milhões após acusações de lavagem de dinheiro no Cash App",
+      "link": "https://livecoins.com.br/block-e-multada-em-us-964-milhoes-apos-acusacoes-de-lavagem-de-dinheiro-no-cash-app/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/cash-app.jpg",
+      "data": "2026-12-18T17:33:17+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "MiniPay, carteira de stablecoins da Opera, passa a oferecer contas com chave Pix e saldo em dólares digitais em parceria com corretora Ripio no Brasil",
+      "link": "https://livecoins.com.br/minipay-carteira-de-stablecoins-da-opera-passa-a-oferecer-contas-com-chave-pix-e-saldo-em-dolares-digitais-em-parceria-com-corretora-ripio-no-brasil/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Navegador-Opera.jpg",
+      "data": "2026-12-18T16:13:23+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Operação Ciber Noel cumpre mandados por ataque de R$ 8 milhões a fundos e lavagem com criptomoedas",
+      "link": "https://livecoins.com.br/operacao-ciber-noel-cumpre-mandados-por-ataque-de-r-8-milhoes-a-fundos-e-lavagem-com-criptomoedas/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/PC-SP.jpg",
+      "data": "2026-12-18T15:44:55+00:00"
     },
     {
       "fonte": "Livecoins",
@@ -21,27 +42,6 @@
       "link": "https://livecoins.com.br/brasil-usa-blockchain-ia-e-gov-br-no-mercado-regulado-de-carbono-que-preve-arrecadar-r-57-bilhoes/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Foto-de-mercado-de-carbono.jpg",
       "data": "2026-12-18T10:02:07+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Receita Federal anuncia DeCripto 2.0 para corretoras de criptomoedas",
-      "link": "https://livecoins.com.br/receita-federal-anuncia-decripto-2-0-para-corretoras-de-criptomoedas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Bitcoin-em-destaque-com-simbolo-da-Receita-Federal-do-Brasil.jpg",
-      "data": "2026-12-17T21:02:33+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Mineradora CleanSpark anuncia venda de 7.442 bitcoins, cerca de metade de suas reservas",
-      "link": "https://livecoins.com.br/mineradora-cleanspark-anuncia-venda-de-7-442-bitcoins-cerca-de-metade-de-suas-reservas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/cleanspark.jpg",
-      "data": "2026-12-17T17:01:54+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Projeto que institui segregação patrimonial em corretoras de criptomoedas vai para sanção de Lula",
-      "link": "https://livecoins.com.br/projeto-que-institui-segregacao-patrimonial-em-corretoras-de-criptomoedas-vai-para-sancao-de-lula/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Lula-em-Miami.jpg",
-      "data": "2026-12-17T14:11:55+00:00"
     }
   ]
 }
