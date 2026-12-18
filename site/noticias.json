@@ -1,19 +1,33 @@
 {
-  "atualizado": "2026-12-17T23:58:32+00:00",
+  "atualizado": "2026-12-18T15:27:39+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "Memecoin perde 85% de seu valor após ser removida da Binance Alpha",
+      "link": "https://livecoins.com.br/memecoin-perde-85-de-seu-valor-apos-ser-removida-da-binance-alpha/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/binance-3.jpg",
+      "data": "2026-12-18T14:57:42+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "FBI revela que hackers norte-coreanos usaram empresa fictícia para oferecer falsas vagas de emprego e roubar criptomoedas",
+      "link": "https://livecoins.com.br/fbi-revela-que-hackers-norte-coreanos-usaram-empresa-ficticia-para-oferecer-falsas-vagas-de-emprego-e-roubar-criptomoedas/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/hackers.jpg",
+      "data": "2026-12-18T14:01:20+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Brasil usa blockchain, IA e gov.br no mercado regulado de carbono que prevê arrecadar R$ 57 bilhões",
+      "link": "https://livecoins.com.br/brasil-usa-blockchain-ia-e-gov-br-no-mercado-regulado-de-carbono-que-preve-arrecadar-r-57-bilhoes/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Foto-de-mercado-de-carbono.jpg",
+      "data": "2026-12-18T10:02:07+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Receita Federal anuncia DeCripto 2.0 para corretoras de criptomoedas",
       "link": "https://livecoins.com.br/receita-federal-anuncia-decripto-2-0-para-corretoras-de-criptomoedas/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Bitcoin-em-destaque-com-simbolo-da-Receita-Federal-do-Brasil.jpg",
       "data": "2026-12-17T21:02:33+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Coreia do Norte foi responsável por 86% das criptomoedas roubadas em 2026, diz Chainalysis",
-      "link": "https://livecoins.com.br/coreia-do-norte-foi-responsavel-por-86-das-criptomoedas-roubadas-em-2026-diz-chainalysis/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/coreia-do-norte-criptomoedas.jpg",
-      "data": "2026-12-17T18:43:17+00:00"
     },
     {
       "fonte": "Livecoins",
@@ -28,20 +42,6 @@
       "link": "https://livecoins.com.br/projeto-que-institui-segregacao-patrimonial-em-corretoras-de-criptomoedas-vai-para-sancao-de-lula/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Lula-em-Miami.jpg",
       "data": "2026-12-17T14:11:55+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Operação Springfield bloqueia bens de 76 alvos por fraudes de R$ 261 milhões ligadas a criptomoedas",
-      "link": "https://livecoins.com.br/operacao-springfield-bloqueia-bens-de-76-alvos-por-fraudes-de-r-261-milhoes-ligadas-a-criptomoedas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Policia-Civil-de-SP-em-destaque.jpg",
-      "data": "2026-12-17T08:26:58+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Bitcoin cai 6,7% enquanto dólar mostra força contra outras moedas",
-      "link": "https://livecoins.com.br/bitcoin-cai-67-enquanto-dolar-mostra-forca-contra-outras-moedas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/bitcoin-3.jpg",
-      "data": "2026-12-16T18:44:31+00:00"
     }
   ]
 }
