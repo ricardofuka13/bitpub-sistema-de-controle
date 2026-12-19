@@ -1,6 +1,13 @@
 {
-  "atualizado": "2026-12-18T23:57:57+00:00",
+  "atualizado": "2026-12-19T14:46:12+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "Ethereum recebe nota 1 da S&P Global e supera Solana, Arbitrum e Base em teste de risco",
+      "link": "https://livecoins.com.br/ethereum-recebe-nota-1-da-sp-global-e-supera-solana-arbitrum-e-base-em-teste-de-risco/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Ethereum-em-pe-com-outras-moedas-em-baixo.jpg",
+      "data": "2026-12-19T09:21:06+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "BEE4 ultrapassa a marca de R$ 10 bilhões em ativos depositados em 2026 e avança na securitização",
@@ -35,13 +42,6 @@
       "link": "https://livecoins.com.br/operacao-ciber-noel-cumpre-mandados-por-ataque-de-r-8-milhoes-a-fundos-e-lavagem-com-criptomoedas/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/PC-SP.jpg",
       "data": "2026-12-18T15:44:55+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Brasil usa blockchain, IA e gov.br no mercado regulado de carbono que prevê arrecadar R$ 57 bilhões",
-      "link": "https://livecoins.com.br/brasil-usa-blockchain-ia-e-gov-br-no-mercado-regulado-de-carbono-que-preve-arrecadar-r-57-bilhoes/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Foto-de-mercado-de-carbono.jpg",
-      "data": "2026-12-18T10:02:07+00:00"
     }
   ]
 }
