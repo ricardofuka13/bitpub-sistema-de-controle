@@ -1,6 +1,13 @@
 {
-  "atualizado": "2026-12-20T14:55:54+00:00",
+  "atualizado": "2026-12-20T23:59:18+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "Brasil e demais países da América Latina ignoram bear market em cripto e expandem uso de blockchain",
+      "link": "https://livecoins.com.br/brasil-e-demais-paises-da-america-latina-ignoram-bear-market-em-cripto-e-expandem-uso-de-blockchain/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Bandeira-do-Brasil-em-destaque-total.jpg",
+      "data": "2026-12-20T19:45:03+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Binance Research testa agentes de IA em 40 reuniões do Fed e mostra quais sinais funcionam melhor",
@@ -35,13 +42,6 @@
       "link": "https://livecoins.com.br/bee4-ultrapassa-a-marca-de-r-10-bilhoes-em-ativos-depositados-em-2026-e-avanca-na-securitizacao/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Patricia-Stille-BEE4.jpg",
       "data": "2026-12-18T21:23:05+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "STJ solta fundador da OnilX da prisão, Fábio Lino, com tornozeleira e veto a criptomoedas",
-      "link": "https://livecoins.com.br/stj-solta-fundador-da-onilx-da-prisao-fabio-lino-com-tornozeleira-e-veto-a-criptomoedas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Fabio-Lino-em-audiencia-de-custodia-apos-prisao-pela-PF.jpg",
-      "data": "2026-12-18T18:00:01+00:00"
     }
   ]
 }
