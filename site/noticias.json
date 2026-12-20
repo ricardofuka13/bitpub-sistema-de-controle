@@ -1,6 +1,13 @@
 {
-  "atualizado": "2026-12-19T23:37:06+00:00",
+  "atualizado": "2026-12-20T14:55:54+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "Binance Research testa agentes de IA em 40 reuniões do Fed e mostra quais sinais funcionam melhor",
+      "link": "https://livecoins.com.br/binance-research-testa-agentes-de-ia-em-40-reunioes-do-fed-e-mostra-quais-sinais-funcionam-melhor/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Tela-de-codigo.jpg",
+      "data": "2026-12-20T13:32:56+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Justiça dá 30 dias para esposa venezuelana do Faraó dos bitcoins entregar senhas de criptomoedas em troca da liberdade",
@@ -35,13 +42,6 @@
       "link": "https://livecoins.com.br/stj-solta-fundador-da-onilx-da-prisao-fabio-lino-com-tornozeleira-e-veto-a-criptomoedas/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Fabio-Lino-em-audiencia-de-custodia-apos-prisao-pela-PF.jpg",
       "data": "2026-12-18T18:00:01+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Block é multada em US$ 964 milhões após acusações de lavagem de dinheiro no Cash App",
-      "link": "https://livecoins.com.br/block-e-multada-em-us-964-milhoes-apos-acusacoes-de-lavagem-de-dinheiro-no-cash-app/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/cash-app.jpg",
-      "data": "2026-12-18T17:33:17+00:00"
     }
   ]
 }
