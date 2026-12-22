@@ -1,6 +1,34 @@
 {
-  "atualizado": "2026-12-22T02:27:31+00:00",
+  "atualizado": "2026-12-22T16:16:58+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "Justiça manda extrair chaves de criptomoedas após achar R$ 2 milhões em golpe de falsas doações no DF e STF rejeita pedido de defesa",
+      "link": "https://livecoins.com.br/justica-manda-extrair-chaves-de-criptomoedas-apos-achar-r-2-milhoes-em-golpe-de-falsas-doacoes-no-df-e-stf-rejeita-pedido-de-defesa/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Flavio-Dino-olhando.jpg",
+      "data": "2026-12-22T14:40:54+00:00"
+    },
+    {
+      "fonte": "Cointelegraph Brasil",
+      "titulo": "O dilema quântico do Bitcoin pode dividir a rede em duas, diz Shaulov",
+      "link": "https://cointelegraph.com.br/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBK3F7ZWPJDR2NN6MFN02A/fireblocks-shaulov-magazine.png",
+      "data": "2026-12-22T13:00:00+00:00"
+    },
+    {
+      "fonte": "Cointelegraph Brasil",
+      "titulo": "Bitcoin se recupera acima de US$ 45 mil enquanto ações asiáticas recuam com projeto de lei dos EUA sobre chips",
+      "link": "https://cointelegraph.com.br/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M72H4DJ226BDHE1MFZ2MJ0XJ/analysis-psychoanalyst2-1.jpg",
+      "data": "2026-12-22T10:14:15+00:00"
+    },
+    {
+      "fonte": "Cointelegraph Brasil",
+      "titulo": "ETFs de Ether registram sequência de três dias de entradas enquanto saídas de ETFs de Bitcoin recomeçam",
+      "link": "https://cointelegraph.com.br/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEE08YZZ56H31EAGKZC363B/eth-etf-waiting-21.jpg",
+      "data": "2026-12-22T09:27:56+00:00"
+    },
     {
       "fonte": "Cointelegraph Brasil",
       "titulo": "Provedor de carteiras Bitcoin Casa alerta sobre phishing após vazamento de dados de clientes",
@@ -14,34 +42,6 @@
       "link": "https://livecoins.com.br/esposa-do-farao-dos-bitcoins-e-liberada-da-prisao-pela-justica-do-rio-em-decisao-tomada-em-menos-de-uma-hora-e-nao-precisa-entregar-saldo-de-bitcoin/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Mirelis-Zerpa-na-Times-Square.jpg",
       "data": "2026-12-21T19:34:18+00:00"
-    },
-    {
-      "fonte": "Cointelegraph Brasil",
-      "titulo": "Strategy triplica compras de Bitcoin para 1.500 BTC à medida que vendas de ações levantam US$ 630 milhões",
-      "link": "https://cointelegraph.com.br/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg",
-      "data": "2026-12-21T13:28:07+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "“Ideia de que Satoshi Nakamoto morreu é pura especulação”, diz Adam Back a Cobra ao prever que ele moverá bitcoins",
-      "link": "https://livecoins.com.br/ideia-de-que-satoshi-nakamoto-morreu-e-pura-especulacao-diz-adam-back-a-cobra-ao-prever-que-ele-movera-bitcoins/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Imagem-de-um-possivel-Satoshi-Nakamoto-vendo-suas-carteiras-antigas-no-computador.jpg",
-      "data": "2026-12-21T12:49:19+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Governadora do Acre propõe redução de imposto de até 6% sobre doações com regras para criptomoedas e ações",
-      "link": "https://livecoins.com.br/governadora-do-acre-propoe-reducao-de-imposto-de-ate-6-sobre-doacoes-com-regras-para-criptomoedas-e-acoes/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Governadora-do-Acre.jpeg",
-      "data": "2026-12-21T12:03:34+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "PF apreende Ferrari e Lamborghini em SP de foragido suspeito de lavar milhões com criptomoedas",
-      "link": "https://livecoins.com.br/pf-apreende-ferrari-e-lamborghini-em-sp-de-foragido-suspeito-de-lavar-milhoes-com-criptomoedas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Solare-operacao.jpg",
-      "data": "2026-12-21T11:20:55+00:00"
     }
   ]
 }
