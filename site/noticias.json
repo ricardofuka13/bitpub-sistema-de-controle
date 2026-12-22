@@ -1,6 +1,20 @@
 {
-  "atualizado": "2026-12-21T18:18:34+00:00",
+  "atualizado": "2026-12-22T02:27:31+00:00",
   "noticias": [
+    {
+      "fonte": "Cointelegraph Brasil",
+      "titulo": "Provedor de carteiras Bitcoin Casa alerta sobre phishing após vazamento de dados de clientes",
+      "link": "https://cointelegraph.com.br/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADJ24K29YG064ZFWMHPBFDJ/hi-irs-letter-on-crypto-reporting-is-wakeup-call-even-if-you-dont-receive-one.jpg",
+      "data": "2026-12-22T00:25:54+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Esposa do Faraó dos Bitcoins é liberada da prisão pela Justiça do Rio em decisão tomada em menos de uma hora e não precisa entregar saldo de bitcoin",
+      "link": "https://livecoins.com.br/esposa-do-farao-dos-bitcoins-e-liberada-da-prisao-pela-justica-do-rio-em-decisao-tomada-em-menos-de-uma-hora-e-nao-precisa-entregar-saldo-de-bitcoin/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Mirelis-Zerpa-na-Times-Square.jpg",
+      "data": "2026-12-21T19:34:18+00:00"
+    },
     {
       "fonte": "Cointelegraph Brasil",
       "titulo": "Strategy triplica compras de Bitcoin para 1.500 BTC à medida que vendas de ações levantam US$ 630 milhões",
@@ -28,20 +42,6 @@
       "link": "https://livecoins.com.br/pf-apreende-ferrari-e-lamborghini-em-sp-de-foragido-suspeito-de-lavar-milhoes-com-criptomoedas/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Solare-operacao.jpg",
       "data": "2026-12-21T11:20:55+00:00"
-    },
-    {
-      "fonte": "Cointelegraph Brasil",
-      "titulo": "Michael Saylor não vê “motivo” para forçar detentores de Bitcoin a migrar",
-      "link": "https://cointelegraph.com.br/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg",
-      "data": "2026-12-21T03:52:03+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Brasil e demais países da América Latina ignoram bear market em cripto e expandem uso de blockchain",
-      "link": "https://livecoins.com.br/brasil-e-demais-paises-da-america-latina-ignoram-bear-market-em-cripto-e-expandem-uso-de-blockchain/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Bandeira-do-Brasil-em-destaque-total.jpg",
-      "data": "2026-12-20T19:45:03+00:00"
     }
   ]
 }
