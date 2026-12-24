@@ -1,6 +1,20 @@
 {
-  "atualizado": "2026-12-23T16:03:54+00:00",
+  "atualizado": "2026-12-24T00:58:17+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "China estuda banir produção e reparo de rigs de mineração de bitcoin e criptomoedas",
+      "link": "https://livecoins.com.br/china-estuda-banir-producao-e-reparo-de-rigs-de-mineracao-de-bitcoin-e-criptomoedas/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/China-producao-de-equipamentos-de-mineracao-de-bitcoin-e-criptomoedas.jpg",
+      "data": "2026-12-23T21:09:41+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "PF indicia 15 pessoas na Operação Iznop dias após STJ soltar fundador da OnilX",
+      "link": "https://livecoins.com.br/pf-indicia-15-pessoas-na-operacao-iznop-dias-apos-stj-soltar-fundador-da-onilx/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Agente-da-PF-na-Operacao-Iznop.jpg",
+      "data": "2026-12-23T16:39:52+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Sob ordem de Flávio Dino no STF, CVM e Banco Central unem forças para regular tokenização e criptomoedas",
@@ -28,20 +42,6 @@
       "link": "https://livecoins.com.br/ceo-da-coinbase-diz-que-fase-de-especulacao-acabou-e-aponta-5-pilares-do-futuro-das-criptomoedas/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Brian-Armstrong.jpg",
       "data": "2026-12-22T22:24:21+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Justiça manda extrair chaves de criptomoedas após achar R$ 2 milhões em golpe de falsas doações no DF e STF rejeita pedido de defesa",
-      "link": "https://livecoins.com.br/justica-manda-extrair-chaves-de-criptomoedas-apos-achar-r-2-milhoes-em-golpe-de-falsas-doacoes-no-df-e-stf-rejeita-pedido-de-defesa/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Flavio-Dino-olhando.jpg",
-      "data": "2026-12-22T14:40:54+00:00"
-    },
-    {
-      "fonte": "Cointelegraph Brasil",
-      "titulo": "O dilema quântico do Bitcoin pode dividir a rede em duas, diz Shaulov",
-      "link": "https://cointelegraph.com.br/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBK3F7ZWPJDR2NN6MFN02A/fireblocks-shaulov-magazine.png",
-      "data": "2026-12-22T13:00:00+00:00"
     }
   ]
 }
