@@ -1,6 +1,20 @@
 {
-  "atualizado": "2026-12-24T00:58:17+00:00",
+  "atualizado": "2026-12-24T15:58:39+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "Receita da Argentina adota novo padrão da OCDE com foco em dinheiro eletrônico, CBDCs e criptomoedas",
+      "link": "https://livecoins.com.br/receita-da-argentina-adota-novo-padrao-da-ocde-com-foco-em-dinheiro-eletronico-cbdcs-e-criptomoedas/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Bandeira-da-Argentina-com-pessoas-ao-fundo.jpg",
+      "data": "2026-12-24T11:51:12+00:00"
+    },
+    {
+      "fonte": "Cointelegraph Brasil",
+      "titulo": "Bitcoin e ações asiáticas encontram clima festivo no Natal com trégua comercial entre EUA e China",
+      "link": "https://cointelegraph.com.br/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAKJHV4MKKGJ8FJHE6W1G4D6/hi-bitcoin-vs-gold-who-wins-the-christmas-rally.jpg",
+      "data": "2026-12-24T09:08:08+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "China estuda banir produção e reparo de rigs de mineração de bitcoin e criptomoedas",
@@ -28,20 +42,6 @@
       "link": "https://livecoins.com.br/eua-pedem-confisco-de-us-1-milhao-em-usdc-apos-homem-perder-us-576-mil-da-aposentadoria-em-corretora-falsa/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Dolar-digital-em-app.jpg",
       "data": "2026-12-23T12:23:06+00:00"
-    },
-    {
-      "fonte": "Cointelegraph Brasil",
-      "titulo": "China volta a atacar a mineração de Bitcoin, desta vez mirando a produção de equipamentos",
-      "link": "https://cointelegraph.com.br/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAGZK0BCC3GCVVZ2WZE50ZB1/hi-china-mining-ban-1.jpg",
-      "data": "2026-12-23T09:00:17+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "CEO da Coinbase diz que fase de especulação acabou e aponta 5 pilares do futuro das criptomoedas",
-      "link": "https://livecoins.com.br/ceo-da-coinbase-diz-que-fase-de-especulacao-acabou-e-aponta-5-pilares-do-futuro-das-criptomoedas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Brian-Armstrong.jpg",
-      "data": "2026-12-22T22:24:21+00:00"
     }
   ]
 }
