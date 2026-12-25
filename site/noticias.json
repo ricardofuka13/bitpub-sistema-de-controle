@@ -1,6 +1,13 @@
 {
-  "atualizado": "2026-12-24T15:58:39+00:00",
+  "atualizado": "2026-12-25T00:55:48+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "“Bitcoin ficou barato e a vontade sumiu”, diz Raul Sena ao alertar para queda até US$ 20 mil",
+      "link": "https://livecoins.com.br/bitcoin-ficou-barato-e-a-vontade-sumiu-diz-raul-sena-ao-alertar-para-queda-ate-us-20-mil/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Raul-Sena-em-palestra.jpg",
+      "data": "2026-12-24T17:50:34+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Receita da Argentina adota novo padrão da OCDE com foco em dinheiro eletrônico, CBDCs e criptomoedas",
@@ -35,13 +42,6 @@
       "link": "https://livecoins.com.br/sob-ordem-de-flavio-dino-no-stf-cvm-e-banco-central-unem-forcas-para-regular-tokenizacao-e-criptomoedas/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/CVM-e-Banco-Central-do-Brasil-fiscalizando-tokenizacao-e-criptomoedas.jpg",
       "data": "2026-12-23T15:03:09+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "EUA pedem confisco de US$ 1 milhão em USDC após homem perder US$ 576 mil da aposentadoria em corretora falsa",
-      "link": "https://livecoins.com.br/eua-pedem-confisco-de-us-1-milhao-em-usdc-apos-homem-perder-us-576-mil-da-aposentadoria-em-corretora-falsa/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Dolar-digital-em-app.jpg",
-      "data": "2026-12-23T12:23:06+00:00"
     }
   ]
 }
