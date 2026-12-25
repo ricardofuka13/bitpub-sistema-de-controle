@@ -1,6 +1,20 @@
 {
-  "atualizado": "2026-12-25T00:55:48+00:00",
+  "atualizado": "2026-12-25T16:02:54+00:00",
   "noticias": [
+    {
+      "fonte": "Cointelegraph Brasil",
+      "titulo": "Bitcoin toca US$ 50 mil pela primeira vez em 2 semanas enquanto o rali de Natal se mantém",
+      "link": "https://cointelegraph.com.br/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPAA979FFFW9B58N706H5HV/christmas-themed-bitcoin-50k.png",
+      "data": "2026-12-25T09:42:25+00:00"
+    },
+    {
+      "fonte": "Cointelegraph Brasil",
+      "titulo": "ETFs de Bitcoin atraem US$ 282 milhões na véspera de Natal e revertem saídas semanais",
+      "link": "https://cointelegraph.com.br/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAP3Z9W7FS7T4A4FZFNJ764M/analysis-analytic-xmas-tree-present-happy-new-year.jpg",
+      "data": "2026-12-25T08:44:07+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "“Bitcoin ficou barato e a vontade sumiu”, diz Raul Sena ao alertar para queda até US$ 20 mil",
@@ -28,20 +42,6 @@
       "link": "https://livecoins.com.br/china-estuda-banir-producao-e-reparo-de-rigs-de-mineracao-de-bitcoin-e-criptomoedas/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/China-producao-de-equipamentos-de-mineracao-de-bitcoin-e-criptomoedas.jpg",
       "data": "2026-12-23T21:09:41+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "PF indicia 15 pessoas na Operação Iznop dias após STJ soltar fundador da OnilX",
-      "link": "https://livecoins.com.br/pf-indicia-15-pessoas-na-operacao-iznop-dias-apos-stj-soltar-fundador-da-onilx/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Agente-da-PF-na-Operacao-Iznop.jpg",
-      "data": "2026-12-23T16:39:52+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Sob ordem de Flávio Dino no STF, CVM e Banco Central unem forças para regular tokenização e criptomoedas",
-      "link": "https://livecoins.com.br/sob-ordem-de-flavio-dino-no-stf-cvm-e-banco-central-unem-forcas-para-regular-tokenizacao-e-criptomoedas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/CVM-e-Banco-Central-do-Brasil-fiscalizando-tokenizacao-e-criptomoedas.jpg",
-      "data": "2026-12-23T15:03:09+00:00"
     }
   ]
 }
