@@ -1,6 +1,13 @@
 {
-  "atualizado": "2026-12-26T15:23:35+00:00",
+  "atualizado": "2026-12-27T15:45:44+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "Anbima lança guia para prevenção de fraudes no mercado de ativos virtuais",
+      "link": "https://livecoins.com.br/anbima-lanca-guia-para-prevencao-de-fraudes-no-mercado-de-ativos-virtuais/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Livro-ao-lado-de-aplicativo-de-blockchain.jpg",
+      "data": "2026-12-27T13:35:04+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Coinbase sofre ataque hacker no dia de Natal e perde mais de US$ 85 milhões",
@@ -35,13 +42,6 @@
       "link": "https://livecoins.com.br/bitcoin-ficou-barato-e-a-vontade-sumiu-diz-raul-sena-ao-alertar-para-queda-ate-us-20-mil/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Raul-Sena-em-palestra.jpg",
       "data": "2026-12-24T17:50:34+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Receita da Argentina adota novo padrão da OCDE com foco em dinheiro eletrônico, CBDCs e criptomoedas",
-      "link": "https://livecoins.com.br/receita-da-argentina-adota-novo-padrao-da-ocde-com-foco-em-dinheiro-eletronico-cbdcs-e-criptomoedas/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Bandeira-da-Argentina-com-pessoas-ao-fundo.jpg",
-      "data": "2026-12-24T11:51:12+00:00"
     }
   ]
 }
