@@ -1,6 +1,13 @@
 {
-  "atualizado": "2026-12-27T15:45:44+00:00",
+  "atualizado": "2026-12-28T00:21:38+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "Deputado propõe pena de até 10 anos para pirâmides com criptomoedas e multa a corretoras que atrasarem bloqueios",
+      "link": "https://livecoins.com.br/deputado-propoe-pena-de-ate-10-anos-para-piramides-com-criptomoedas-e-multa-a-corretoras-que-atrasarem-bloqueios/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Deputado-DF.jpg",
+      "data": "2026-12-27T15:55:14+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Anbima lança guia para prevenção de fraudes no mercado de ativos virtuais",
@@ -35,13 +42,6 @@
       "link": "https://cointelegraph.com.br/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAP3Z9W7FS7T4A4FZFNJ764M/analysis-analytic-xmas-tree-present-happy-new-year.jpg",
       "data": "2026-12-25T08:44:07+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "“Bitcoin ficou barato e a vontade sumiu”, diz Raul Sena ao alertar para queda até US$ 20 mil",
-      "link": "https://livecoins.com.br/bitcoin-ficou-barato-e-a-vontade-sumiu-diz-raul-sena-ao-alertar-para-queda-ate-us-20-mil/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Raul-Sena-em-palestra.jpg",
-      "data": "2026-12-24T17:50:34+00:00"
     }
   ]
 }
