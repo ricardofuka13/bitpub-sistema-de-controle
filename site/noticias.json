@@ -1,6 +1,13 @@
 {
-  "atualizado": "2026-12-28T19:31:23+00:00",
+  "atualizado": "2026-12-29T03:17:59+00:00",
   "noticias": [
+    {
+      "fonte": "Cointelegraph Brasil",
+      "titulo": "Ouro enfrenta pior ano desde 2013, enquanto Bitcoin se prepara para perdas anuais consecutivas",
+      "link": "https://cointelegraph.com.br/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg",
+      "data": "2026-12-28T19:17:10+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Bitcoin perde os US$ 50 mil com ataque dos EUA a Cuba",
@@ -35,13 +42,6 @@
       "link": "https://livecoins.com.br/bitcoin-tem-pior-dezembro-em-tres-anos-com-queda-de-178-e-pico-de-vendas-de-us-1379-bilhoes/",
       "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Bitcoin-em-destaque-do-cenario.jpg",
       "data": "2026-12-28T06:45:12+00:00"
-    },
-    {
-      "fonte": "Cointelegraph Brasil",
-      "titulo": "Bitcoin recua para US$ 48,5 mil à medida que a alta de Natal perde força novamente",
-      "link": "https://cointelegraph.com.br/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg",
-      "data": "2026-12-28T03:28:24+00:00"
     }
   ]
 }
