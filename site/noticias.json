@@ -1,47 +1,47 @@
 {
-  "atualizado": "2026-12-30T01:42:56+00:00",
+  "atualizado": "2026-12-30T16:39:43+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "Lei Maria da Penha pode ganhar regra para congelar criptomoedas e contas digitais de agressores",
+      "link": "https://livecoins.com.br/lei-maria-da-penha-pode-ganhar-regra-para-congelar-criptomoedas-e-contas-digitais-de-agressores/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Celia-Xakriaba.jpg",
+      "data": "2026-12-30T15:49:38+00:00"
+    },
+    {
+      "fonte": "Cointelegraph Brasil",
+      "titulo": "Bitcoin sobreviveria a um apocalipse zumbi? Grandes questões",
+      "link": "https://cointelegraph.com.br/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M73P3XATSA3MW47PYMQXA83F/magazinewould-bitcoin-survive-a-zombie-apocalypse.jpg",
+      "data": "2026-12-30T13:03:00+00:00"
+    },
+    {
+      "fonte": "Cointelegraph Brasil",
+      "titulo": "Executivo da Coinbase vincula mais US$ 1 bilhão em Bitcoin a Satoshi Nakamoto",
+      "link": "https://cointelegraph.com.br/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3461CMEVSTBMGN1E972Z4G/who-is-satoshi-again-1.jpg",
+      "data": "2026-12-30T11:44:23+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Ex-jogador do Avaí vê negócio melar no Uruguai porque clube quis pagar com criptomoedas",
+      "link": "https://livecoins.com.br/ex-jogador-do-avai-ve-negocio-melar-no-uruguai-porque-clube-quis-pagar-com-criptomoedas/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Ex-jogador-do-Avai-argentino.jpg",
+      "data": "2026-12-30T11:29:06+00:00"
+    },
+    {
+      "fonte": "Cointelegraph Brasil",
+      "titulo": "Compradores de Bitcoin na Coinbase e na Binance em foco enquanto rompimento de US$ 50 mil segue no radar",
+      "link": "https://cointelegraph.com.br/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3611FX57EQS4HC6XHD69ZK/hi-bitcoin-could-be-the-next-big-inflation-hedge-960x640.webp",
+      "data": "2026-12-30T10:25:56+00:00"
+    },
     {
       "fonte": "Cointelegraph Brasil",
       "titulo": "Brasil Bitcoin interrompe operações após suspeita de hack de US$ 6,7 milhões",
       "link": "https://cointelegraph.com.br/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1918QN9JCZBJSME8TZ13T1/hi-ransomware-money-being-cashed-out-through-centralized-exchanges-how-to-stop-this-2.png",
       "data": "2026-12-29T17:41:49+00:00"
-    },
-    {
-      "fonte": "Cointelegraph Brasil",
-      "titulo": "Bitcoin enfrenta risco de queda para US$ 45 mil com alta dos rendimentos dos Treasuries",
-      "link": "https://cointelegraph.com.br/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB17CER5E9MQT8AA7WP5M3B6/hi-what-are-bonds-and-how-do-they-work-for-crypto-red-960x640.webp",
-      "data": "2026-12-29T16:52:31+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Corretora de criptomoedas parceira do Mercado Livre, Ripio suspende serviços após invasão a computador de desenvolvedor e barra ataque com uso de IA",
-      "link": "https://livecoins.com.br/corretora-de-criptomoedas-parceira-do-mercado-livre-ripio-suspende-servicos-apos-invasao-a-computador-de-desenvolvedor-e-barra-ataque-com-uso-de-ia/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Ripio.jpg",
-      "data": "2026-12-29T16:46:25+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Possível ataque hacker contra corretora Brasil Bitcoin leva R$ 38 milhões em cripto da empresa",
-      "link": "https://livecoins.com.br/possivel-ataque-hacker-contra-corretora-brasil-bitcoin-leva-r-38-milhoes-em-cripto-da-empresa/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Imagem-da-Brasil-Bitcoin-em-possivel-ataque-hacker.jpg",
-      "data": "2026-12-29T14:32:56+00:00"
-    },
-    {
-      "fonte": "Cointelegraph Brasil",
-      "titulo": "Metaplanet investe na fintech japonesa Nudge e planeja cartão com recompensas em Bitcoin",
-      "link": "https://cointelegraph.com.br/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22VM784R14VGQAGK2E33BPY/hi-metaplanet-vs-strategy-key-differences-in-their-approach-to-bitcoin-holdings-2.jpg",
-      "data": "2026-12-29T13:46:45+00:00"
-    },
-    {
-      "fonte": "Cointelegraph Brasil",
-      "titulo": "Cazaquistão adiciona Bitcoin minerado à reserva cripto, diz ministro",
-      "link": "https://cointelegraph.com.br/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0QD8Y76ZGEHG2B3JMF8A4M/coins-damba-waterfall-kazakhstan-1.jpg",
-      "data": "2026-12-29T12:11:54+00:00"
     }
   ]
 }
