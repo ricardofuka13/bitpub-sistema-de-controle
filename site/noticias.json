@@ -1,6 +1,20 @@
 {
-  "atualizado": "2026-12-29T16:50:42+00:00",
+  "atualizado": "2026-12-30T01:42:56+00:00",
   "noticias": [
+    {
+      "fonte": "Cointelegraph Brasil",
+      "titulo": "Brasil Bitcoin interrompe operações após suspeita de hack de US$ 6,7 milhões",
+      "link": "https://cointelegraph.com.br/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1918QN9JCZBJSME8TZ13T1/hi-ransomware-money-being-cashed-out-through-centralized-exchanges-how-to-stop-this-2.png",
+      "data": "2026-12-29T17:41:49+00:00"
+    },
+    {
+      "fonte": "Cointelegraph Brasil",
+      "titulo": "Bitcoin enfrenta risco de queda para US$ 45 mil com alta dos rendimentos dos Treasuries",
+      "link": "https://cointelegraph.com.br/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB17CER5E9MQT8AA7WP5M3B6/hi-what-are-bonds-and-how-do-they-work-for-crypto-red-960x640.webp",
+      "data": "2026-12-29T16:52:31+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Corretora de criptomoedas parceira do Mercado Livre, Ripio suspende serviços após invasão a computador de desenvolvedor e barra ataque com uso de IA",
@@ -28,20 +42,6 @@
       "link": "https://cointelegraph.com.br/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0QD8Y76ZGEHG2B3JMF8A4M/coins-damba-waterfall-kazakhstan-1.jpg",
       "data": "2026-12-29T12:11:54+00:00"
-    },
-    {
-      "fonte": "Livecoins",
-      "titulo": "Concurso do Banco Central paga R$ 20 mil e exige domínio de criptomoedas, stablecoins, RWA e Drex",
-      "link": "https://livecoins.com.br/concurso-do-banco-central-paga-r-20-mil-e-exige-dominio-de-criptomoedas-stablecoins-rwa-e-drex/",
-      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Pessoa-estudante-observando-logo-do-Banco-Central-do-Brasil.jpg",
-      "data": "2026-12-29T12:08:46+00:00"
-    },
-    {
-      "fonte": "Cointelegraph Brasil",
-      "titulo": "As saídas de capital do Bitcoin atingem ritmo “recorde”, o realized cap cai 6,6%",
-      "link": "https://cointelegraph.com.br/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0NHRRS8H1C1MQMN372S87A/article-covers-245599-bitcoin-bear-market-almost-over-btc-price-metric-outpaces-2022-bottom-960x640.webp",
-      "data": "2026-12-29T11:00:20+00:00"
     }
   ]
 }
