@@ -1,6 +1,13 @@
 {
-  "atualizado": "2026-12-30T16:39:43+00:00",
+  "atualizado": "2026-12-31T01:23:42+00:00",
   "noticias": [
+    {
+      "fonte": "Cointelegraph Brasil",
+      "titulo": "Por que a Coinbase pode precisar de uma nova câmara de compensação para os perpétuos de Bitcoin",
+      "link": "https://cointelegraph.com.br/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg",
+      "data": "2026-12-30T16:21:32+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Lei Maria da Penha pode ganhar regra para congelar criptomoedas e contas digitais de agressores",
@@ -35,13 +42,6 @@
       "link": "https://cointelegraph.com.br/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3611FX57EQS4HC6XHD69ZK/hi-bitcoin-could-be-the-next-big-inflation-hedge-960x640.webp",
       "data": "2026-12-30T10:25:56+00:00"
-    },
-    {
-      "fonte": "Cointelegraph Brasil",
-      "titulo": "Brasil Bitcoin interrompe operações após suspeita de hack de US$ 6,7 milhões",
-      "link": "https://cointelegraph.com.br/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1918QN9JCZBJSME8TZ13T1/hi-ransomware-money-being-cashed-out-through-centralized-exchanges-how-to-stop-this-2.png",
-      "data": "2026-12-29T17:41:49+00:00"
     }
   ]
 }
