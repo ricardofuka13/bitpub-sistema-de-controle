@@ -1,6 +1,20 @@
 {
-  "atualizado": "2026-12-31T16:50:21+00:00",
+  "atualizado": "2027-01-01T16:57:52+00:00",
   "noticias": [
+    {
+      "fonte": "Cointelegraph Brasil",
+      "titulo": "ETFs de Bitcoin dos EUA registram primeira saída líquida anual, com investidores retirando US$ 7,3 bilhões",
+      "link": "https://cointelegraph.com.br/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8P56QEY5ZTNYVXX27FR5R2/coin-fall-bitcoin-etf.jpg",
+      "data": "2027-01-01T13:33:03+00:00"
+    },
+    {
+      "fonte": "Livecoins",
+      "titulo": "Atualizações do Ethereum podem travar 317 mil ETH de validadores antigos em preparo contra risco quântico",
+      "link": "https://livecoins.com.br/atualizacoes-do-ethereum-podem-travar-317-mil-eth-de-validadores-antigos-em-preparo-contra-risco-quantico/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Ethereum-em-cores.jpg",
+      "data": "2027-01-01T13:04:10+00:00"
+    },
     {
       "fonte": "Livecoins",
       "titulo": "Bitcoin derrete 43% em 2026, apaga US$ 783 bilhões e vive primeiro ano de fuga nos ETFs",
@@ -28,20 +42,6 @@
       "link": "https://cointelegraph.com.br/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4824V2PK2P4PSFCXS89MPH7/hi-time-is-our-best-friend-bitcoins-12-month-trajectory-to-etf.jpg",
       "data": "2026-12-31T08:38:29+00:00"
-    },
-    {
-      "fonte": "Cointelegraph Brasil",
-      "titulo": "Desenvolvedor do Bitcoin mantém apoio ao Waystone apesar de alerta da NSA",
-      "link": "https://cointelegraph.com.br/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB57QW1ECTR8D4DR70DA48GQ/stone-volatility-instability-balance-crypto-market-unstable-bitcoin-coin.jpg",
-      "data": "2026-12-31T05:09:07+00:00"
-    },
-    {
-      "fonte": "Cointelegraph Brasil",
-      "titulo": "Bitcoin supera brevemente US$ 51 mil enquanto US$ 350 milhões em posições vendidas de BTC são liquidadas",
-      "link": "https://cointelegraph.com.br/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg",
-      "data": "2026-12-31T02:14:05+00:00"
     }
   ]
 }
