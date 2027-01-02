@@ -1,6 +1,13 @@
 {
-  "atualizado": "2027-01-01T16:57:52+00:00",
+  "atualizado": "2027-01-02T15:54:16+00:00",
   "noticias": [
+    {
+      "fonte": "Livecoins",
+      "titulo": "Crypto.com confirma incidente em fornecedora que pode ter exposto dados de clientes da Exchange",
+      "link": "https://livecoins.com.br/crypto-com-confirma-incidente-em-fornecedora-que-pode-ter-exposto-dados-de-clientes-da-exchange/",
+      "imagem": "https://livecoins.com.br/wp-content/uploads/2026/12/Crypto-confirma-problema-com-fornecedora.jpg",
+      "data": "2027-01-02T13:20:52+00:00"
+    },
     {
       "fonte": "Cointelegraph Brasil",
       "titulo": "ETFs de Bitcoin dos EUA registram primeira saída líquida anual, com investidores retirando US$ 7,3 bilhões",
@@ -35,13 +42,6 @@
       "link": "https://cointelegraph.com.br/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB5QQMTYRZ7NQM7GDZZ9G7KQ/article-covers-246823-bitcoin-difficulty-drops-11-worst-2021-china-ban-960x640.webp",
       "data": "2026-12-31T10:25:50+00:00"
-    },
-    {
-      "fonte": "Cointelegraph Brasil",
-      "titulo": "ETFs de Bitcoin atraem US$ 53 milhões no penúltimo dia de negociação de 2026",
-      "link": "https://cointelegraph.com.br/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagem": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4824V2PK2P4PSFCXS89MPH7/hi-time-is-our-best-friend-bitcoins-12-month-trajectory-to-etf.jpg",
-      "data": "2026-12-31T08:38:29+00:00"
     }
   ]
 }
